@@ -1,0 +1,26 @@
+{
+  "study": "AR-7",
+  "date": "2026-11-27",
+  "measurement_archive_sha256": "8337db035d00795b5f962e01d548e14455728e560d6c375c44e13c791266da93",
+  "archive_uncompressed_sha256": "c597cf8b84e9e50e4b8de1e4e615bf4964cf232cdcb6dec94983ec9414e74382",
+  "models": {
+    "0.8B": {
+      "id": "Qwen/Qwen3.5-0.8B",
+      "revision": "2fc06364715b967f1860aea9cf38778875588b17",
+      "weights_sha256": "04b1c301231dd422b8860db31311ab2721511346a32cb1e079c4c4e5f1fe4696"
+    },
+    "2B": {
+      "id": "Qwen/Qwen3.5-2B",
+      "revision": "15852e8c16360a2fea060d615a32b45270f8a8fc",
+      "weights_sha256": "aa33250c4fc64891ddfaba3a314fd9542ea371843c387178b425fbcc5ed680b1"
+    }
+  },
+  "runtime": {
+    "torch": "2.7.1+cu128",
+    "transformers": "5.17.0",
+    "cuda": "12.8",
+    "gpu": "NVIDIA GeForce RTX 4060 Ti"
+  },
+  "claims": "Saved-answer analysis; hash of archive is provenance, not independent replication.",
+  "scope": "initial 32 and additional 64 non-thinking outputs; proxy 16 and thinking 4 diagnostics"
+}

@@ -1,0 +1,5 @@
+model,mode,tasks,seeds_per_task,answers,correct,truncated,eos_without_format,eos_wrong_number,output_tokens,generation_seconds,paired_gains,paired_losses
+0.8B,baseline,8,3,24,17,0,0,7,2708,137.921,5,10
+0.8B,repeat,8,3,24,12,2,6,4,5024,279.92,5,10
+2B,baseline,8,3,24,21,0,3,0,3833,212.8,1,1
+2B,repeat,8,3,24,21,0,2,1,4051,239.359,1,1
