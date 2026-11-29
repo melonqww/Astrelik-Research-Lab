@@ -15,6 +15,7 @@ A non-commercial research lab studying language-model training, data, memory, ev
 | [AR-5 — Identifier diversity and argument binding](studies/training/AR-5-variable-binding/README.md) | Training and code generalization | Completed matched fine-tuning comparison; primary and post-hoc results separated |
 | [AR-6 — Stale kNN memory and probability gates](studies/memory/AR-6-knn-stale-memory/README.md) | Memory and evaluation | Completed controlled comparison across three seeds; saved-trace analysis |
 | [AR-7 — Repeating a layer in a pretrained language model](studies/inference/AR-7-layer-recurrence/README.md) | Inference and model architecture | Exploratory paired study across two models; three seeds per task |
+| [AR-7 continuation — Recurrence under a time ceiling](studies/inference/AR-7-compute-budget/README.md) | Inference and evaluation | Two models, 16 tasks and two seeds; time-ceiling comparison |
 
 Study reports are currently written in Russian. Each report presents its question, method, results, limitations, and available reproduction materials. Negative results are retained; releasing an improved model is not a requirement for a useful study.
 
