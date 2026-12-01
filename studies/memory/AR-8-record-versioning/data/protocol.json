@@ -1,0 +1,29 @@
+{
+  "version": 3,
+  "status": "dev-informed format revision fixed before evaluation",
+  "question": "How do first-version, latest-per-key and replacement memory policies perform when a local language model extracts records from synthetic user messages?",
+  "data_sha256": "d488bdbb55bea9da78db152b83c5c9cb547a09167ce33b714d568950ae4ce4dc",
+  "panel": "16 independent scripted dialogues: four development and 12 evaluation; equal update and coexistence cases per split. Each includes three messages and two fixed key queries.",
+  "models": [
+    "Qwen3.5-0.8B",
+    "Qwen3.5-2B"
+  ],
+  "method": "Process each user message independently with the same greedy model and fixed extraction instruction. Accept only one exact key=value or key: value line with an allowed key and a nonempty value. Invalid output adds no memory record. Feed the same extracted records to all three memory policies. Queries use the known requested key; gold facts and answers are used only for scoring.",
+  "policies": [
+    "append_first",
+    "append_latest_scoped",
+    "replace_latest"
+  ],
+  "primary": "Exact match on incoming and unaffected query by kind, model and policy; report paired gains/losses and abstentions. History is a separate storage property, not semantic answering.",
+  "secondary": "Strict per-message key-and-value extraction correctness, invalid format and key errors, costs and timing; include an oracle structured-extraction control labeled as such, never available to real policies.",
+  "generation": {
+    "thinking": false,
+    "do_sample": false,
+    "max_new_tokens": 96,
+    "use_cache": true
+  },
+  "dev_gate": "Check model availability, CUDA, finite output, complete saved records and parser behavior; model accuracy is not a pass criterion. If mechanics or protocol fail, stop. Results may guide corrections only before evaluation with an explicit new protocol version.",
+  "evaluation": "Run once on the fixed evaluation cases after both dev gates pass; record all outputs including invalids. No selection of a model or policy on evaluation outcomes.",
+  "limits": "Synthetic English, one user, known query key and known label vocabulary; no entity resolution, ambiguous or dishonest evidence, multi-hop reasoning, learned retrieval or real dialogue. Wall time and finite sample are not general performance. Publication requires separate owner instruction.",
+  "revision": "Development v1 exposed separator mismatch and v2 showed ambiguous labels. Before evaluation, instruction now defines each label and provides an unrelated example. Evaluation cases and scoring remain unchanged; v1 and v2 dev outputs retained."
+}

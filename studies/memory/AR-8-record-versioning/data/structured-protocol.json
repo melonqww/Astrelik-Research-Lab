@@ -1,0 +1,60 @@
+{
+  "created_on": "2026-12-01",
+  "title": "Record versioning and coexistence",
+  "question": "On controlled fact changes, how do append-first, append-with-latest-per-key, physical replacement, and global-latest selection trade current-value correctness, coexistence of unaffected facts, historical recoverability, and storage?",
+  "scope": "Technical replay over AR-6 procedural fact pairs; not a claim about native kNN record metadata",
+  "source": "technical/AR-6-knn-stale-memory",
+  "source_sha256": {
+    "code/tasks.py": "45d3b99db34a62785a3bca33115f78b0c027981aa38d5f7e10f116c473205d89",
+    "data/pairs.json": "00ee8cf8fc829a2e5120ce47fa436ebddd893208d5ccfe7d707755952282f600",
+    "README.md": "ff11120263a49e8d0125870a125fa0942ee985df3f2b4f447ec698c987c4e134",
+    "REPORT.md": "50e833148cd2e540461609c8424ed116d9d43625ad9bfbfccc0c94153b499d75"
+  },
+  "dataset_selection": {
+    "dev_pair_ids": [
+      "ar6-iid-000",
+      "ar6-iid-001"
+    ],
+    "eval_rule": "All memory_recall and memory_update pairs except the two predeclared dev IDs; include IID and OOD separately; exclude execute_counter because it has no key-value record identity",
+    "expected_eval": "62 cases: 30 IID after excluding two development IDs plus 32 OOD"
+  },
+  "synthetic_assumptions": [
+    "Each effective fact is a structured key/value record, keyed by task key and scoped as a unique synthetic entity per case.",
+    "Write sequence 0 is the previous state and sequence 1 is the update; sequence numbers are synthetic ordering metadata, not observed timestamps.",
+    "A new record is directly supplied by the explicit current fact/update in the prompt; no model-generated extraction is simulated.",
+    "Each case has at least one unaffected fact key; only distinct keys coexist."
+  ],
+  "policies": [
+    "append_first: keep both versions and retrieve the earliest version for a key (stale baseline).",
+    "append_latest_scoped: keep both versions; retrieve the highest sequence for the requested key.",
+    "replace_latest: remove prior version for the same key and store only the latest; unaffected keys remain.",
+    "global_latest: retrieve the globally newest record regardless of requested key (negative control for unscoped recency)."
+  ],
+  "metrics": [
+    "current_accuracy: proportion exact on updated-key queries.",
+    "coexistence_accuracy: exact on every unaffected-key query; also report macro-average per case to avoid cases with many keys dominating.",
+    "history_recall: can an explicit as-of-sequence-0 query recover the old value?",
+    "stored_records: count after update per case and mean.",
+    "conflict_rate: queried updated-key result equals old value."
+  ],
+  "development": "Two fixed IID cases, used only to exercise schema and policy mechanics. No parameter or policy selection. Not included in eval.",
+  "evaluation": "Frozen 60-case remainder; no selection/tuning on labels or outcomes. Report IID/OOD and family strata.",
+  "baseline": "append_first",
+  "budgets": {
+    "inference": "none",
+    "training": "none",
+    "external_dependencies": "none",
+    "runtime_seconds": 30,
+    "memory": "small JSON dataset only"
+  },
+  "gates": {
+    "pilot": "Run unit tests and dev replay on exactly two IDs; require schema/oracle invariants, old-vs-new conflict exists in every case, unaffected keys preserved, scoped-latest and replace-latest exact on the updated key, and append-first returns old. Stop on failure.",
+    "main": "Run only if pilot passes; one deterministic evaluation; no retries, tuning, added data, or post-hoc policy."
+  },
+  "exclusions": [
+    "No natural language extraction quality.",
+    "No neural model or native kNN forward pass.",
+    "No real timestamps, provenance uncertainty, concurrent writers, deletion, or multi-hop relational reasoning.",
+    "No statistical significance or generalization claim; cases derive from one procedural generator."
+  ]
+}

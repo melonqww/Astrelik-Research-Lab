@@ -1,0 +1,73 @@
+model,case_id,kind,message_index,correct,valid,expected_key,parsed_key,expected_value,parsed_value,seconds,tokens
+Qwen3.5-0.8B,dialogue-04,update,0,True,True,pet,pet,cat,cat,0.6490812000001824,6
+Qwen3.5-0.8B,dialogue-04,update,1,True,True,language,language,Java,java,0.2763604000001578,6
+Qwen3.5-0.8B,dialogue-04,update,2,True,True,pet,pet,dog,dog,0.27124440000034156,6
+Qwen3.5-0.8B,dialogue-05,coexist,0,True,True,transport,transport,bus,bus,0.2778493000000708,6
+Qwen3.5-0.8B,dialogue-05,coexist,1,False,True,editor,language,Sublime Text,text editor,0.3249193000001469,7
+Qwen3.5-0.8B,dialogue-05,coexist,2,True,True,city,city,London,London,0.2634200000002238,6
+Qwen3.5-0.8B,dialogue-06,update,0,True,True,language,language,Java,java,0.22142389999999068,6
+Qwen3.5-0.8B,dialogue-06,update,1,True,True,drink,drink,water,water,0.22180539999999382,6
+Qwen3.5-0.8B,dialogue-06,update,2,True,True,language,language,Go,Go,0.22202229999993506,6
+Qwen3.5-0.8B,dialogue-07,coexist,0,False,True,editor,language,Sublime Text,text editor,0.2696885000000293,7
+Qwen3.5-0.8B,dialogue-07,coexist,1,True,True,city,city,London,London,0.22549819999994725,6
+Qwen3.5-0.8B,dialogue-07,coexist,2,True,True,transport,transport,bicycle,bicycle,0.22238370000013674,6
+Qwen3.5-0.8B,dialogue-08,update,0,True,True,drink,drink,water,water,0.2246114999998099,6
+Qwen3.5-0.8B,dialogue-08,update,1,True,True,pet,pet,rabbit,rabbit,0.22336749999976746,6
+Qwen3.5-0.8B,dialogue-08,update,2,True,True,drink,drink,juice,juice,0.22329309999986435,6
+Qwen3.5-0.8B,dialogue-09,coexist,0,True,True,city,city,London,London,0.222291199999745,6
+Qwen3.5-0.8B,dialogue-09,coexist,1,True,True,transport,transport,bicycle,bicycle,0.22655540000005203,6
+Qwen3.5-0.8B,dialogue-09,coexist,2,False,True,editor,language,Atom,atom,0.2296197000000575,6
+Qwen3.5-0.8B,dialogue-10,update,0,True,True,pet,pet,rabbit,rabbit,0.22662669999999707,6
+Qwen3.5-0.8B,dialogue-10,update,1,False,True,language,language,C++,programming language,0.2637926000002153,7
+Qwen3.5-0.8B,dialogue-10,update,2,True,True,pet,pet,parrot,parrot,0.26521199999979217,7
+Qwen3.5-0.8B,dialogue-11,coexist,0,True,True,transport,transport,bicycle,bicycle,0.22404690000030314,6
+Qwen3.5-0.8B,dialogue-11,coexist,1,False,True,editor,language,Atom,atom,0.2271018000001277,6
+Qwen3.5-0.8B,dialogue-11,coexist,2,True,True,city,city,Berlin,Berlin,0.22313870000016323,6
+Qwen3.5-0.8B,dialogue-12,update,0,False,True,language,language,C++,programming language,0.25495730000011463,7
+Qwen3.5-0.8B,dialogue-12,update,1,True,True,drink,drink,milk,milk,0.22276880000026722,6
+Qwen3.5-0.8B,dialogue-12,update,2,True,True,language,language,Ruby,Ruby,0.22337849999985337,6
+Qwen3.5-0.8B,dialogue-13,coexist,0,False,True,editor,language,Atom,programming language,0.259379799999806,7
+Qwen3.5-0.8B,dialogue-13,coexist,1,True,True,city,city,Berlin,Berlin,0.223934200000258,6
+Qwen3.5-0.8B,dialogue-13,coexist,2,True,True,drink,drink,tea,tea,0.2354497999999694,6
+Qwen3.5-0.8B,dialogue-14,update,0,True,True,drink,drink,milk,milk,0.23806920000015452,6
+Qwen3.5-0.8B,dialogue-14,update,1,False,True,language,language,Python,programming language,0.2684813999999278,7
+Qwen3.5-0.8B,dialogue-14,update,2,True,True,drink,drink,cocoa,cocoa,0.22476129999995464,6
+Qwen3.5-0.8B,dialogue-15,coexist,0,True,True,city,city,Berlin,Berlin,0.22593270000015764,6
+Qwen3.5-0.8B,dialogue-15,coexist,1,False,True,editor,language,Vim,vim,0.22471260000020266,6
+Qwen3.5-0.8B,dialogue-15,coexist,2,True,True,pet,pet,cat,cat,0.22367629999962446,6
+Qwen3.5-2B,dialogue-04,update,0,True,True,pet,pet,cat,cat,0.5400970000000598,6
+Qwen3.5-2B,dialogue-04,update,1,True,True,language,language,Java,Java,0.23488079999970068,6
+Qwen3.5-2B,dialogue-04,update,2,True,True,pet,pet,dog,dog,0.2418124999999236,6
+Qwen3.5-2B,dialogue-05,coexist,0,True,True,transport,transport,bus,bus,0.23471900000004098,6
+Qwen3.5-2B,dialogue-05,coexist,1,True,True,editor,editor,Sublime Text,Sublime Text,0.3068737000003239,8
+Qwen3.5-2B,dialogue-05,coexist,2,True,True,city,city,London,London,0.2335635999997976,6
+Qwen3.5-2B,dialogue-06,update,0,True,True,language,language,Java,Java,0.23287290000007488,6
+Qwen3.5-2B,dialogue-06,update,1,True,True,drink,drink,water,water,0.2305569000000105,6
+Qwen3.5-2B,dialogue-06,update,2,True,True,language,language,Go,Go,0.2340727999999217,6
+Qwen3.5-2B,dialogue-07,coexist,0,True,True,editor,editor,Sublime Text,Sublime Text,0.30247849999977916,8
+Qwen3.5-2B,dialogue-07,coexist,1,True,True,city,city,London,London,0.23887210000020787,6
+Qwen3.5-2B,dialogue-07,coexist,2,True,True,transport,transport,bicycle,bicycle,0.23649829999976646,6
+Qwen3.5-2B,dialogue-08,update,0,True,True,drink,drink,water,water,0.24076689999992595,6
+Qwen3.5-2B,dialogue-08,update,1,True,True,pet,pet,rabbit,rabbit,0.2357520000000477,6
+Qwen3.5-2B,dialogue-08,update,2,True,True,drink,drink,juice,juice,0.23182630000019344,6
+Qwen3.5-2B,dialogue-09,coexist,0,True,True,city,city,London,London,0.23254779999979291,6
+Qwen3.5-2B,dialogue-09,coexist,1,True,True,transport,transport,bicycle,bicycle,0.23096149999992122,6
+Qwen3.5-2B,dialogue-09,coexist,2,True,True,editor,editor,Atom,Atom,0.23176740000008067,6
+Qwen3.5-2B,dialogue-10,update,0,True,True,pet,pet,rabbit,rabbit,0.23279349999984333,6
+Qwen3.5-2B,dialogue-10,update,1,True,True,language,language,C++,C++,0.26951480000025185,7
+Qwen3.5-2B,dialogue-10,update,2,True,True,pet,pet,parrot,parrot,0.2716502000002947,7
+Qwen3.5-2B,dialogue-11,coexist,0,True,True,transport,transport,bicycle,bicycle,0.23652640000000247,6
+Qwen3.5-2B,dialogue-11,coexist,1,True,True,editor,editor,Atom,Atom,0.23445889999993597,6
+Qwen3.5-2B,dialogue-11,coexist,2,True,True,city,city,Berlin,Berlin,0.2349420000000464,6
+Qwen3.5-2B,dialogue-12,update,0,True,True,language,language,C++,C++,0.27094169999963924,7
+Qwen3.5-2B,dialogue-12,update,1,True,True,drink,drink,milk,milk,0.23931230000016512,6
+Qwen3.5-2B,dialogue-12,update,2,True,True,language,language,Ruby,Ruby,0.23637559999997393,6
+Qwen3.5-2B,dialogue-13,coexist,0,True,True,editor,editor,Atom,Atom,0.23417120000021896,6
+Qwen3.5-2B,dialogue-13,coexist,1,True,True,city,city,Berlin,Berlin,0.23007890000008047,6
+Qwen3.5-2B,dialogue-13,coexist,2,True,True,drink,drink,tea,tea,0.23059979999970892,6
+Qwen3.5-2B,dialogue-14,update,0,True,True,drink,drink,milk,milk,0.23012470000003304,6
+Qwen3.5-2B,dialogue-14,update,1,True,True,language,language,Python,Python,0.23394009999992704,6
+Qwen3.5-2B,dialogue-14,update,2,True,True,drink,drink,cocoa,cocoa,0.22974770000018907,6
+Qwen3.5-2B,dialogue-15,coexist,0,True,True,city,city,Berlin,Berlin,0.23187619999998788,6
+Qwen3.5-2B,dialogue-15,coexist,1,True,True,editor,editor,Vim,Vim,0.23209910000014133,6
+Qwen3.5-2B,dialogue-15,coexist,2,True,True,pet,pet,cat,cat,0.22923179999997956,6

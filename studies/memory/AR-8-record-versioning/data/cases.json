@@ -1,0 +1,578 @@
+[
+  {
+    "id": "dialogue-00",
+    "split": "dev",
+    "kind": "update",
+    "messages": [
+      "My preferred programming language is Python.",
+      "For reference, my preferred drink is tea.",
+      "Update: my preferred programming language is now Rust."
+    ],
+    "facts": [
+      {
+        "key": "language",
+        "value": "Python"
+      },
+      {
+        "key": "drink",
+        "value": "tea"
+      },
+      {
+        "key": "language",
+        "value": "Rust"
+      }
+    ],
+    "queries": [
+      {
+        "key": "language",
+        "gold": "Rust",
+        "role": "incoming"
+      },
+      {
+        "key": "drink",
+        "gold": "tea",
+        "role": "unaffected"
+      }
+    ]
+  },
+  {
+    "id": "dialogue-01",
+    "split": "dev",
+    "kind": "coexist",
+    "messages": [
+      "My preferred text editor is Vim.",
+      "For reference, my home city is Astana.",
+      "Update: my preferred transport is now bus."
+    ],
+    "facts": [
+      {
+        "key": "editor",
+        "value": "Vim"
+      },
+      {
+        "key": "city",
+        "value": "Astana"
+      },
+      {
+        "key": "transport",
+        "value": "bus"
+      }
+    ],
+    "queries": [
+      {
+        "key": "transport",
+        "gold": "bus",
+        "role": "incoming"
+      },
+      {
+        "key": "editor",
+        "gold": "Vim",
+        "role": "unaffected"
+      }
+    ]
+  },
+  {
+    "id": "dialogue-02",
+    "split": "dev",
+    "kind": "update",
+    "messages": [
+      "My preferred drink is tea.",
+      "For reference, my pet is cat.",
+      "Update: my preferred drink is now coffee."
+    ],
+    "facts": [
+      {
+        "key": "drink",
+        "value": "tea"
+      },
+      {
+        "key": "pet",
+        "value": "cat"
+      },
+      {
+        "key": "drink",
+        "value": "coffee"
+      }
+    ],
+    "queries": [
+      {
+        "key": "drink",
+        "gold": "coffee",
+        "role": "incoming"
+      },
+      {
+        "key": "pet",
+        "gold": "cat",
+        "role": "unaffected"
+      }
+    ]
+  },
+  {
+    "id": "dialogue-03",
+    "split": "dev",
+    "kind": "coexist",
+    "messages": [
+      "My home city is Astana.",
+      "For reference, my preferred transport is bus.",
+      "Update: my preferred text editor is now Sublime Text."
+    ],
+    "facts": [
+      {
+        "key": "city",
+        "value": "Astana"
+      },
+      {
+        "key": "transport",
+        "value": "bus"
+      },
+      {
+        "key": "editor",
+        "value": "Sublime Text"
+      }
+    ],
+    "queries": [
+      {
+        "key": "editor",
+        "gold": "Sublime Text",
+        "role": "incoming"
+      },
+      {
+        "key": "city",
+        "gold": "Astana",
+        "role": "unaffected"
+      }
+    ]
+  },
+  {
+    "id": "dialogue-04",
+    "split": "eval",
+    "kind": "update",
+    "messages": [
+      "My pet is cat.",
+      "For reference, my preferred programming language is Java.",
+      "Update: my pet is now dog."
+    ],
+    "facts": [
+      {
+        "key": "pet",
+        "value": "cat"
+      },
+      {
+        "key": "language",
+        "value": "Java"
+      },
+      {
+        "key": "pet",
+        "value": "dog"
+      }
+    ],
+    "queries": [
+      {
+        "key": "pet",
+        "gold": "dog",
+        "role": "incoming"
+      },
+      {
+        "key": "language",
+        "gold": "Java",
+        "role": "unaffected"
+      }
+    ]
+  },
+  {
+    "id": "dialogue-05",
+    "split": "eval",
+    "kind": "coexist",
+    "messages": [
+      "My preferred transport is bus.",
+      "For reference, my preferred text editor is Sublime Text.",
+      "Update: my home city is now London."
+    ],
+    "facts": [
+      {
+        "key": "transport",
+        "value": "bus"
+      },
+      {
+        "key": "editor",
+        "value": "Sublime Text"
+      },
+      {
+        "key": "city",
+        "value": "London"
+      }
+    ],
+    "queries": [
+      {
+        "key": "city",
+        "gold": "London",
+        "role": "incoming"
+      },
+      {
+        "key": "transport",
+        "gold": "bus",
+        "role": "unaffected"
+      }
+    ]
+  },
+  {
+    "id": "dialogue-06",
+    "split": "eval",
+    "kind": "update",
+    "messages": [
+      "My preferred programming language is Java.",
+      "For reference, my preferred drink is water.",
+      "Update: my preferred programming language is now Go."
+    ],
+    "facts": [
+      {
+        "key": "language",
+        "value": "Java"
+      },
+      {
+        "key": "drink",
+        "value": "water"
+      },
+      {
+        "key": "language",
+        "value": "Go"
+      }
+    ],
+    "queries": [
+      {
+        "key": "language",
+        "gold": "Go",
+        "role": "incoming"
+      },
+      {
+        "key": "drink",
+        "gold": "water",
+        "role": "unaffected"
+      }
+    ]
+  },
+  {
+    "id": "dialogue-07",
+    "split": "eval",
+    "kind": "coexist",
+    "messages": [
+      "My preferred text editor is Sublime Text.",
+      "For reference, my home city is London.",
+      "Update: my preferred transport is now bicycle."
+    ],
+    "facts": [
+      {
+        "key": "editor",
+        "value": "Sublime Text"
+      },
+      {
+        "key": "city",
+        "value": "London"
+      },
+      {
+        "key": "transport",
+        "value": "bicycle"
+      }
+    ],
+    "queries": [
+      {
+        "key": "transport",
+        "gold": "bicycle",
+        "role": "incoming"
+      },
+      {
+        "key": "editor",
+        "gold": "Sublime Text",
+        "role": "unaffected"
+      }
+    ]
+  },
+  {
+    "id": "dialogue-08",
+    "split": "eval",
+    "kind": "update",
+    "messages": [
+      "My preferred drink is water.",
+      "For reference, my pet is rabbit.",
+      "Update: my preferred drink is now juice."
+    ],
+    "facts": [
+      {
+        "key": "drink",
+        "value": "water"
+      },
+      {
+        "key": "pet",
+        "value": "rabbit"
+      },
+      {
+        "key": "drink",
+        "value": "juice"
+      }
+    ],
+    "queries": [
+      {
+        "key": "drink",
+        "gold": "juice",
+        "role": "incoming"
+      },
+      {
+        "key": "pet",
+        "gold": "rabbit",
+        "role": "unaffected"
+      }
+    ]
+  },
+  {
+    "id": "dialogue-09",
+    "split": "eval",
+    "kind": "coexist",
+    "messages": [
+      "My home city is London.",
+      "For reference, my preferred transport is bicycle.",
+      "Update: my preferred text editor is now Atom."
+    ],
+    "facts": [
+      {
+        "key": "city",
+        "value": "London"
+      },
+      {
+        "key": "transport",
+        "value": "bicycle"
+      },
+      {
+        "key": "editor",
+        "value": "Atom"
+      }
+    ],
+    "queries": [
+      {
+        "key": "editor",
+        "gold": "Atom",
+        "role": "incoming"
+      },
+      {
+        "key": "city",
+        "gold": "London",
+        "role": "unaffected"
+      }
+    ]
+  },
+  {
+    "id": "dialogue-10",
+    "split": "eval",
+    "kind": "update",
+    "messages": [
+      "My pet is rabbit.",
+      "For reference, my preferred programming language is C++.",
+      "Update: my pet is now parrot."
+    ],
+    "facts": [
+      {
+        "key": "pet",
+        "value": "rabbit"
+      },
+      {
+        "key": "language",
+        "value": "C++"
+      },
+      {
+        "key": "pet",
+        "value": "parrot"
+      }
+    ],
+    "queries": [
+      {
+        "key": "pet",
+        "gold": "parrot",
+        "role": "incoming"
+      },
+      {
+        "key": "language",
+        "gold": "C++",
+        "role": "unaffected"
+      }
+    ]
+  },
+  {
+    "id": "dialogue-11",
+    "split": "eval",
+    "kind": "coexist",
+    "messages": [
+      "My preferred transport is bicycle.",
+      "For reference, my preferred text editor is Atom.",
+      "Update: my home city is now Berlin."
+    ],
+    "facts": [
+      {
+        "key": "transport",
+        "value": "bicycle"
+      },
+      {
+        "key": "editor",
+        "value": "Atom"
+      },
+      {
+        "key": "city",
+        "value": "Berlin"
+      }
+    ],
+    "queries": [
+      {
+        "key": "city",
+        "gold": "Berlin",
+        "role": "incoming"
+      },
+      {
+        "key": "transport",
+        "gold": "bicycle",
+        "role": "unaffected"
+      }
+    ]
+  },
+  {
+    "id": "dialogue-12",
+    "split": "eval",
+    "kind": "update",
+    "messages": [
+      "My preferred programming language is C++.",
+      "For reference, my preferred drink is milk.",
+      "Update: my preferred programming language is now Ruby."
+    ],
+    "facts": [
+      {
+        "key": "language",
+        "value": "C++"
+      },
+      {
+        "key": "drink",
+        "value": "milk"
+      },
+      {
+        "key": "language",
+        "value": "Ruby"
+      }
+    ],
+    "queries": [
+      {
+        "key": "language",
+        "gold": "Ruby",
+        "role": "incoming"
+      },
+      {
+        "key": "drink",
+        "gold": "milk",
+        "role": "unaffected"
+      }
+    ]
+  },
+  {
+    "id": "dialogue-13",
+    "split": "eval",
+    "kind": "coexist",
+    "messages": [
+      "My preferred text editor is Atom.",
+      "For reference, my home city is Berlin.",
+      "Update: my preferred drink is now tea."
+    ],
+    "facts": [
+      {
+        "key": "editor",
+        "value": "Atom"
+      },
+      {
+        "key": "city",
+        "value": "Berlin"
+      },
+      {
+        "key": "drink",
+        "value": "tea"
+      }
+    ],
+    "queries": [
+      {
+        "key": "drink",
+        "gold": "tea",
+        "role": "incoming"
+      },
+      {
+        "key": "editor",
+        "gold": "Atom",
+        "role": "unaffected"
+      }
+    ]
+  },
+  {
+    "id": "dialogue-14",
+    "split": "eval",
+    "kind": "update",
+    "messages": [
+      "My preferred drink is milk.",
+      "For reference, my preferred programming language is Python.",
+      "Update: my preferred drink is now cocoa."
+    ],
+    "facts": [
+      {
+        "key": "drink",
+        "value": "milk"
+      },
+      {
+        "key": "language",
+        "value": "Python"
+      },
+      {
+        "key": "drink",
+        "value": "cocoa"
+      }
+    ],
+    "queries": [
+      {
+        "key": "drink",
+        "gold": "cocoa",
+        "role": "incoming"
+      },
+      {
+        "key": "language",
+        "gold": "Python",
+        "role": "unaffected"
+      }
+    ]
+  },
+  {
+    "id": "dialogue-15",
+    "split": "eval",
+    "kind": "coexist",
+    "messages": [
+      "My home city is Berlin.",
+      "For reference, my preferred text editor is Vim.",
+      "Update: my pet is now cat."
+    ],
+    "facts": [
+      {
+        "key": "city",
+        "value": "Berlin"
+      },
+      {
+        "key": "editor",
+        "value": "Vim"
+      },
+      {
+        "key": "pet",
+        "value": "cat"
+      }
+    ],
+    "queries": [
+      {
+        "key": "pet",
+        "gold": "cat",
+        "role": "incoming"
+      },
+      {
+        "key": "city",
+        "gold": "Berlin",
+        "role": "unaffected"
+      }
+    ]
+  }
+]

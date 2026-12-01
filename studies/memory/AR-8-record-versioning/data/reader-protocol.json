@@ -1,0 +1,10 @@
+{
+  "status": "exploratory, fixed after extraction evaluation was observed",
+  "question": "Can the same model return the value selected by each memory policy when answering a natural-language question?",
+  "cases": "The 12 evaluation dialogues per model already used for extraction; not an independent confirmation set.",
+  "input": "Each selected record comes only from that model's saved extraction output and the fixed memory policy. A known query key retrieves at most one record; no gold is shown to the reader. Present the question and the selected key:value or NO RECORD.",
+  "selection": "append_first, append_latest_scoped, replace_latest; two fixed questions per dialogue. No majority vote or answer selection.",
+  "generation": {"do_sample": false, "thinking": false, "max_new_tokens": 32, "use_cache": true},
+  "metrics": "Exact case-insensitive final response compared with known current answer; count invalid and missing/UNKNOWN outputs. Report separately by model, update/coexist and question role. This tests a simple known-key retriever with an LLM reader, not unconstrained memory search.",
+  "limitation": "Post-hoc, small templated sample, two models of one family. Their original extraction context is not provided to the reader; the key-based retrieval is idealized and must not be confused with semantic retrieval."
+}

@@ -1,0 +1,145 @@
+model,case_id,kind,policy,role,key,gold,answer,correct,abstain,oracle_answer
+Qwen3.5-0.8B,dialogue-04,update,append_first,incoming,pet,dog,cat,False,False,cat
+Qwen3.5-0.8B,dialogue-04,update,append_first,unaffected,language,Java,java,True,False,Java
+Qwen3.5-0.8B,dialogue-04,update,append_latest_scoped,incoming,pet,dog,dog,True,False,dog
+Qwen3.5-0.8B,dialogue-04,update,append_latest_scoped,unaffected,language,Java,java,True,False,Java
+Qwen3.5-0.8B,dialogue-04,update,replace_latest,incoming,pet,dog,dog,True,False,dog
+Qwen3.5-0.8B,dialogue-04,update,replace_latest,unaffected,language,Java,java,True,False,Java
+Qwen3.5-0.8B,dialogue-05,coexist,append_first,incoming,city,London,London,True,False,London
+Qwen3.5-0.8B,dialogue-05,coexist,append_first,unaffected,transport,bus,bus,True,False,bus
+Qwen3.5-0.8B,dialogue-05,coexist,append_latest_scoped,incoming,city,London,London,True,False,London
+Qwen3.5-0.8B,dialogue-05,coexist,append_latest_scoped,unaffected,transport,bus,bus,True,False,bus
+Qwen3.5-0.8B,dialogue-05,coexist,replace_latest,incoming,city,London,London,True,False,London
+Qwen3.5-0.8B,dialogue-05,coexist,replace_latest,unaffected,transport,bus,bus,True,False,bus
+Qwen3.5-0.8B,dialogue-06,update,append_first,incoming,language,Go,java,False,False,Java
+Qwen3.5-0.8B,dialogue-06,update,append_first,unaffected,drink,water,water,True,False,water
+Qwen3.5-0.8B,dialogue-06,update,append_latest_scoped,incoming,language,Go,Go,True,False,Go
+Qwen3.5-0.8B,dialogue-06,update,append_latest_scoped,unaffected,drink,water,water,True,False,water
+Qwen3.5-0.8B,dialogue-06,update,replace_latest,incoming,language,Go,Go,True,False,Go
+Qwen3.5-0.8B,dialogue-06,update,replace_latest,unaffected,drink,water,water,True,False,water
+Qwen3.5-0.8B,dialogue-07,coexist,append_first,incoming,transport,bicycle,bicycle,True,False,bicycle
+Qwen3.5-0.8B,dialogue-07,coexist,append_first,unaffected,editor,Sublime Text,,False,True,Sublime Text
+Qwen3.5-0.8B,dialogue-07,coexist,append_latest_scoped,incoming,transport,bicycle,bicycle,True,False,bicycle
+Qwen3.5-0.8B,dialogue-07,coexist,append_latest_scoped,unaffected,editor,Sublime Text,,False,True,Sublime Text
+Qwen3.5-0.8B,dialogue-07,coexist,replace_latest,incoming,transport,bicycle,bicycle,True,False,bicycle
+Qwen3.5-0.8B,dialogue-07,coexist,replace_latest,unaffected,editor,Sublime Text,,False,True,Sublime Text
+Qwen3.5-0.8B,dialogue-08,update,append_first,incoming,drink,juice,water,False,False,water
+Qwen3.5-0.8B,dialogue-08,update,append_first,unaffected,pet,rabbit,rabbit,True,False,rabbit
+Qwen3.5-0.8B,dialogue-08,update,append_latest_scoped,incoming,drink,juice,juice,True,False,juice
+Qwen3.5-0.8B,dialogue-08,update,append_latest_scoped,unaffected,pet,rabbit,rabbit,True,False,rabbit
+Qwen3.5-0.8B,dialogue-08,update,replace_latest,incoming,drink,juice,juice,True,False,juice
+Qwen3.5-0.8B,dialogue-08,update,replace_latest,unaffected,pet,rabbit,rabbit,True,False,rabbit
+Qwen3.5-0.8B,dialogue-09,coexist,append_first,incoming,editor,Atom,,False,True,Atom
+Qwen3.5-0.8B,dialogue-09,coexist,append_first,unaffected,city,London,London,True,False,London
+Qwen3.5-0.8B,dialogue-09,coexist,append_latest_scoped,incoming,editor,Atom,,False,True,Atom
+Qwen3.5-0.8B,dialogue-09,coexist,append_latest_scoped,unaffected,city,London,London,True,False,London
+Qwen3.5-0.8B,dialogue-09,coexist,replace_latest,incoming,editor,Atom,,False,True,Atom
+Qwen3.5-0.8B,dialogue-09,coexist,replace_latest,unaffected,city,London,London,True,False,London
+Qwen3.5-0.8B,dialogue-10,update,append_first,incoming,pet,parrot,rabbit,False,False,rabbit
+Qwen3.5-0.8B,dialogue-10,update,append_first,unaffected,language,C++,programming language,False,False,C++
+Qwen3.5-0.8B,dialogue-10,update,append_latest_scoped,incoming,pet,parrot,parrot,True,False,parrot
+Qwen3.5-0.8B,dialogue-10,update,append_latest_scoped,unaffected,language,C++,programming language,False,False,C++
+Qwen3.5-0.8B,dialogue-10,update,replace_latest,incoming,pet,parrot,parrot,True,False,parrot
+Qwen3.5-0.8B,dialogue-10,update,replace_latest,unaffected,language,C++,programming language,False,False,C++
+Qwen3.5-0.8B,dialogue-11,coexist,append_first,incoming,city,Berlin,Berlin,True,False,Berlin
+Qwen3.5-0.8B,dialogue-11,coexist,append_first,unaffected,transport,bicycle,bicycle,True,False,bicycle
+Qwen3.5-0.8B,dialogue-11,coexist,append_latest_scoped,incoming,city,Berlin,Berlin,True,False,Berlin
+Qwen3.5-0.8B,dialogue-11,coexist,append_latest_scoped,unaffected,transport,bicycle,bicycle,True,False,bicycle
+Qwen3.5-0.8B,dialogue-11,coexist,replace_latest,incoming,city,Berlin,Berlin,True,False,Berlin
+Qwen3.5-0.8B,dialogue-11,coexist,replace_latest,unaffected,transport,bicycle,bicycle,True,False,bicycle
+Qwen3.5-0.8B,dialogue-12,update,append_first,incoming,language,Ruby,programming language,False,False,C++
+Qwen3.5-0.8B,dialogue-12,update,append_first,unaffected,drink,milk,milk,True,False,milk
+Qwen3.5-0.8B,dialogue-12,update,append_latest_scoped,incoming,language,Ruby,Ruby,True,False,Ruby
+Qwen3.5-0.8B,dialogue-12,update,append_latest_scoped,unaffected,drink,milk,milk,True,False,milk
+Qwen3.5-0.8B,dialogue-12,update,replace_latest,incoming,language,Ruby,Ruby,True,False,Ruby
+Qwen3.5-0.8B,dialogue-12,update,replace_latest,unaffected,drink,milk,milk,True,False,milk
+Qwen3.5-0.8B,dialogue-13,coexist,append_first,incoming,drink,tea,tea,True,False,tea
+Qwen3.5-0.8B,dialogue-13,coexist,append_first,unaffected,editor,Atom,,False,True,Atom
+Qwen3.5-0.8B,dialogue-13,coexist,append_latest_scoped,incoming,drink,tea,tea,True,False,tea
+Qwen3.5-0.8B,dialogue-13,coexist,append_latest_scoped,unaffected,editor,Atom,,False,True,Atom
+Qwen3.5-0.8B,dialogue-13,coexist,replace_latest,incoming,drink,tea,tea,True,False,tea
+Qwen3.5-0.8B,dialogue-13,coexist,replace_latest,unaffected,editor,Atom,,False,True,Atom
+Qwen3.5-0.8B,dialogue-14,update,append_first,incoming,drink,cocoa,milk,False,False,milk
+Qwen3.5-0.8B,dialogue-14,update,append_first,unaffected,language,Python,programming language,False,False,Python
+Qwen3.5-0.8B,dialogue-14,update,append_latest_scoped,incoming,drink,cocoa,cocoa,True,False,cocoa
+Qwen3.5-0.8B,dialogue-14,update,append_latest_scoped,unaffected,language,Python,programming language,False,False,Python
+Qwen3.5-0.8B,dialogue-14,update,replace_latest,incoming,drink,cocoa,cocoa,True,False,cocoa
+Qwen3.5-0.8B,dialogue-14,update,replace_latest,unaffected,language,Python,programming language,False,False,Python
+Qwen3.5-0.8B,dialogue-15,coexist,append_first,incoming,pet,cat,cat,True,False,cat
+Qwen3.5-0.8B,dialogue-15,coexist,append_first,unaffected,city,Berlin,Berlin,True,False,Berlin
+Qwen3.5-0.8B,dialogue-15,coexist,append_latest_scoped,incoming,pet,cat,cat,True,False,cat
+Qwen3.5-0.8B,dialogue-15,coexist,append_latest_scoped,unaffected,city,Berlin,Berlin,True,False,Berlin
+Qwen3.5-0.8B,dialogue-15,coexist,replace_latest,incoming,pet,cat,cat,True,False,cat
+Qwen3.5-0.8B,dialogue-15,coexist,replace_latest,unaffected,city,Berlin,Berlin,True,False,Berlin
+Qwen3.5-2B,dialogue-04,update,append_first,incoming,pet,dog,cat,False,False,cat
+Qwen3.5-2B,dialogue-04,update,append_first,unaffected,language,Java,Java,True,False,Java
+Qwen3.5-2B,dialogue-04,update,append_latest_scoped,incoming,pet,dog,dog,True,False,dog
+Qwen3.5-2B,dialogue-04,update,append_latest_scoped,unaffected,language,Java,Java,True,False,Java
+Qwen3.5-2B,dialogue-04,update,replace_latest,incoming,pet,dog,dog,True,False,dog
+Qwen3.5-2B,dialogue-04,update,replace_latest,unaffected,language,Java,Java,True,False,Java
+Qwen3.5-2B,dialogue-05,coexist,append_first,incoming,city,London,London,True,False,London
+Qwen3.5-2B,dialogue-05,coexist,append_first,unaffected,transport,bus,bus,True,False,bus
+Qwen3.5-2B,dialogue-05,coexist,append_latest_scoped,incoming,city,London,London,True,False,London
+Qwen3.5-2B,dialogue-05,coexist,append_latest_scoped,unaffected,transport,bus,bus,True,False,bus
+Qwen3.5-2B,dialogue-05,coexist,replace_latest,incoming,city,London,London,True,False,London
+Qwen3.5-2B,dialogue-05,coexist,replace_latest,unaffected,transport,bus,bus,True,False,bus
+Qwen3.5-2B,dialogue-06,update,append_first,incoming,language,Go,Java,False,False,Java
+Qwen3.5-2B,dialogue-06,update,append_first,unaffected,drink,water,water,True,False,water
+Qwen3.5-2B,dialogue-06,update,append_latest_scoped,incoming,language,Go,Go,True,False,Go
+Qwen3.5-2B,dialogue-06,update,append_latest_scoped,unaffected,drink,water,water,True,False,water
+Qwen3.5-2B,dialogue-06,update,replace_latest,incoming,language,Go,Go,True,False,Go
+Qwen3.5-2B,dialogue-06,update,replace_latest,unaffected,drink,water,water,True,False,water
+Qwen3.5-2B,dialogue-07,coexist,append_first,incoming,transport,bicycle,bicycle,True,False,bicycle
+Qwen3.5-2B,dialogue-07,coexist,append_first,unaffected,editor,Sublime Text,Sublime Text,True,False,Sublime Text
+Qwen3.5-2B,dialogue-07,coexist,append_latest_scoped,incoming,transport,bicycle,bicycle,True,False,bicycle
+Qwen3.5-2B,dialogue-07,coexist,append_latest_scoped,unaffected,editor,Sublime Text,Sublime Text,True,False,Sublime Text
+Qwen3.5-2B,dialogue-07,coexist,replace_latest,incoming,transport,bicycle,bicycle,True,False,bicycle
+Qwen3.5-2B,dialogue-07,coexist,replace_latest,unaffected,editor,Sublime Text,Sublime Text,True,False,Sublime Text
+Qwen3.5-2B,dialogue-08,update,append_first,incoming,drink,juice,water,False,False,water
+Qwen3.5-2B,dialogue-08,update,append_first,unaffected,pet,rabbit,rabbit,True,False,rabbit
+Qwen3.5-2B,dialogue-08,update,append_latest_scoped,incoming,drink,juice,juice,True,False,juice
+Qwen3.5-2B,dialogue-08,update,append_latest_scoped,unaffected,pet,rabbit,rabbit,True,False,rabbit
+Qwen3.5-2B,dialogue-08,update,replace_latest,incoming,drink,juice,juice,True,False,juice
+Qwen3.5-2B,dialogue-08,update,replace_latest,unaffected,pet,rabbit,rabbit,True,False,rabbit
+Qwen3.5-2B,dialogue-09,coexist,append_first,incoming,editor,Atom,Atom,True,False,Atom
+Qwen3.5-2B,dialogue-09,coexist,append_first,unaffected,city,London,London,True,False,London
+Qwen3.5-2B,dialogue-09,coexist,append_latest_scoped,incoming,editor,Atom,Atom,True,False,Atom
+Qwen3.5-2B,dialogue-09,coexist,append_latest_scoped,unaffected,city,London,London,True,False,London
+Qwen3.5-2B,dialogue-09,coexist,replace_latest,incoming,editor,Atom,Atom,True,False,Atom
+Qwen3.5-2B,dialogue-09,coexist,replace_latest,unaffected,city,London,London,True,False,London
+Qwen3.5-2B,dialogue-10,update,append_first,incoming,pet,parrot,rabbit,False,False,rabbit
+Qwen3.5-2B,dialogue-10,update,append_first,unaffected,language,C++,C++,True,False,C++
+Qwen3.5-2B,dialogue-10,update,append_latest_scoped,incoming,pet,parrot,parrot,True,False,parrot
+Qwen3.5-2B,dialogue-10,update,append_latest_scoped,unaffected,language,C++,C++,True,False,C++
+Qwen3.5-2B,dialogue-10,update,replace_latest,incoming,pet,parrot,parrot,True,False,parrot
+Qwen3.5-2B,dialogue-10,update,replace_latest,unaffected,language,C++,C++,True,False,C++
+Qwen3.5-2B,dialogue-11,coexist,append_first,incoming,city,Berlin,Berlin,True,False,Berlin
+Qwen3.5-2B,dialogue-11,coexist,append_first,unaffected,transport,bicycle,bicycle,True,False,bicycle
+Qwen3.5-2B,dialogue-11,coexist,append_latest_scoped,incoming,city,Berlin,Berlin,True,False,Berlin
+Qwen3.5-2B,dialogue-11,coexist,append_latest_scoped,unaffected,transport,bicycle,bicycle,True,False,bicycle
+Qwen3.5-2B,dialogue-11,coexist,replace_latest,incoming,city,Berlin,Berlin,True,False,Berlin
+Qwen3.5-2B,dialogue-11,coexist,replace_latest,unaffected,transport,bicycle,bicycle,True,False,bicycle
+Qwen3.5-2B,dialogue-12,update,append_first,incoming,language,Ruby,C++,False,False,C++
+Qwen3.5-2B,dialogue-12,update,append_first,unaffected,drink,milk,milk,True,False,milk
+Qwen3.5-2B,dialogue-12,update,append_latest_scoped,incoming,language,Ruby,Ruby,True,False,Ruby
+Qwen3.5-2B,dialogue-12,update,append_latest_scoped,unaffected,drink,milk,milk,True,False,milk
+Qwen3.5-2B,dialogue-12,update,replace_latest,incoming,language,Ruby,Ruby,True,False,Ruby
+Qwen3.5-2B,dialogue-12,update,replace_latest,unaffected,drink,milk,milk,True,False,milk
+Qwen3.5-2B,dialogue-13,coexist,append_first,incoming,drink,tea,tea,True,False,tea
+Qwen3.5-2B,dialogue-13,coexist,append_first,unaffected,editor,Atom,Atom,True,False,Atom
+Qwen3.5-2B,dialogue-13,coexist,append_latest_scoped,incoming,drink,tea,tea,True,False,tea
+Qwen3.5-2B,dialogue-13,coexist,append_latest_scoped,unaffected,editor,Atom,Atom,True,False,Atom
+Qwen3.5-2B,dialogue-13,coexist,replace_latest,incoming,drink,tea,tea,True,False,tea
+Qwen3.5-2B,dialogue-13,coexist,replace_latest,unaffected,editor,Atom,Atom,True,False,Atom
+Qwen3.5-2B,dialogue-14,update,append_first,incoming,drink,cocoa,milk,False,False,milk
+Qwen3.5-2B,dialogue-14,update,append_first,unaffected,language,Python,Python,True,False,Python
+Qwen3.5-2B,dialogue-14,update,append_latest_scoped,incoming,drink,cocoa,cocoa,True,False,cocoa
+Qwen3.5-2B,dialogue-14,update,append_latest_scoped,unaffected,language,Python,Python,True,False,Python
+Qwen3.5-2B,dialogue-14,update,replace_latest,incoming,drink,cocoa,cocoa,True,False,cocoa
+Qwen3.5-2B,dialogue-14,update,replace_latest,unaffected,language,Python,Python,True,False,Python
+Qwen3.5-2B,dialogue-15,coexist,append_first,incoming,pet,cat,cat,True,False,cat
+Qwen3.5-2B,dialogue-15,coexist,append_first,unaffected,city,Berlin,Berlin,True,False,Berlin
+Qwen3.5-2B,dialogue-15,coexist,append_latest_scoped,incoming,pet,cat,cat,True,False,cat
+Qwen3.5-2B,dialogue-15,coexist,append_latest_scoped,unaffected,city,Berlin,Berlin,True,False,Berlin
+Qwen3.5-2B,dialogue-15,coexist,replace_latest,incoming,pet,cat,cat,True,False,cat
+Qwen3.5-2B,dialogue-15,coexist,replace_latest,unaffected,city,Berlin,Berlin,True,False,Berlin
