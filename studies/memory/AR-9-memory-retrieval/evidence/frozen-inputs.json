@@ -1,0 +1,17 @@
+{
+  "scope": "Exact inputs/configuration before v4 inference",
+  "files": {
+    "data/long-dialogues-v4.json": "f353c0925ebb5adc5b4716555e4f23035a4161b0783388c13e6d06cc00fac465",
+    "data/long-panels-v4.json": "02bac3220893f20ca1cca051a35271f3044d685c58768e6f73a1e3fa31634369",
+    "data/long-annotation-v4.json": "22e7da2f8db470e3397dafd6f1549bf64cf89cc62678e383c170cd244101d016",
+    "protocol-v4.md": "c5ae8eafc74b83486c36a87ba7ddcd9a117511d8d450b961c3d69445c8de390b",
+    "code/long_core_v4.py": "2fda8a5649e7dee8e374b176fa0ed43950440efdf4d4bdde3e0926a690bd1e6c",
+    "code/run_long_v4.py": "43efa6be325db7f3a7876ba50dc21183740fb53f93bc99ff945cd9e8b939cfc5",
+    "code/reader_long_v4.py": "af42fcec39b05377eb192eedf97e5776ae3d2b392baf1151bf6571aec05e8d35",
+    "code/validate_long_v4.py": "988bd4f4206ae6bf6716cae01fe9b4a2298553550464b2b791394d1f8fcb67e2",
+    "code/prepare_long_v4.py": "25c41ac2a3473b4724d27487c93051f1eb5ae536e2e7880662e0915cb548be92",
+    "../AR-9-memory-scale/code/run.py": "1b15a0d8d63fe07a565a02404ca13ccb2d6ba4886b6da03991df172c2fecebb6",
+    "../AR-9-memory-scale/code/core.py": "27dd59b7a99a4daf3f85dae4afabf5b6b8e2b7b2f6c6b6799a0d7c17924cedd1",
+    "../AR-9-memory-scale/code/prompts.py": "6da913d9d0c22730975a56fc101265c69d87b83ce098755cda863ce7570396a5"
+  }
+}

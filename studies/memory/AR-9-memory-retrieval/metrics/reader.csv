@@ -1,145 +1,361 @@
-method,id,condition,language,answer,selected,answerable,strict_exact,selected_supports_gold,correct_without_support
-bm25,mem-007,direct,ru,"Obsidian
-",r04,True,True,True,False
-bm25,mem-008,direct,en,"Emacs
-",r03,True,True,True,False
-bm25,mem-009,direct,ru,"На внешнем диске
-",r01,True,True,True,False
-bm25,mem-010,paraphrase,ru,"Rust
-",r01,True,True,True,False
-bm25,mem-011,paraphrase,en,"By metro.
-",r03,True,False,True,False
-bm25,mem-012,paraphrase,en,"UNKNOWN
-",,True,False,False,False
-bm25,mem-013,update,ru,"Томск
-",r04,True,True,True,False
-bm25,mem-014,update,en,"Fish
-",r02,True,True,True,False
-bm25,mem-015,update,ru,"TickTick
-",r03,True,True,True,False
-bm25,mem-016,history,en,"Before Word, I used to write reports in Word.
-",r03,True,False,False,False
-bm25,mem-017,history,ru,"Перми
-",r02,True,False,True,False
-bm25,mem-018,history,en,"UNKNOWN
-",r04,True,False,False,False
-bm25,mem-019,distractor,ru,"Kotlin
-",r02,True,True,True,False
-bm25,mem-020,distractor,en,"Julia
-",r03,True,True,True,False
-bm25,mem-021,distractor,ru,"В девять.
-",r01,True,False,True,False
-bm25,mem-022,absent,ru,"UNKNOWN
-",r01,False,True,False,False
-bm25,mem-023,absent,en,"UNKNOWN
-",r01,False,True,False,False
-bm25,mem-024,absent,ru,"UNKNOWN
-",,False,True,False,False
-embedding,mem-007,direct,ru,"Obsidian
-",r04,True,True,True,False
-embedding,mem-008,direct,en,"Emacs
-",r03,True,True,True,False
-embedding,mem-009,direct,ru,"На внешнем диске
-",r01,True,True,True,False
-embedding,mem-010,paraphrase,ru,"Rust
-",r01,True,True,True,False
-embedding,mem-011,paraphrase,en,"By metro.
-",r03,True,False,True,False
-embedding,mem-012,paraphrase,en,"Lactose intolerance
-",r03,True,True,True,False
-embedding,mem-013,update,ru,"Томск
-",r04,True,True,True,False
-embedding,mem-014,update,en,"UNKNOWN
-",r01,True,False,False,False
-embedding,mem-015,update,ru,"TickTick
-",r03,True,True,True,False
-embedding,mem-016,history,en,"Before Word, I used to write reports in Word.
-",r03,True,False,False,False
-embedding,mem-017,history,ru,"UNKNOWN
-",r03,True,False,False,False
-embedding,mem-018,history,en,"My previous phone was a Pixel.
-",r03,True,False,True,False
-embedding,mem-019,distractor,ru,"Kotlin
-",r02,True,True,True,False
-embedding,mem-020,distractor,en,"Julia
-",r03,True,True,True,False
-embedding,mem-021,distractor,ru,"В девять.
-",r01,True,False,True,False
-embedding,mem-022,absent,ru,"UNKNOWN
-",r01,False,True,False,False
-embedding,mem-023,absent,en,"UNKNOWN
-",r04,False,True,False,False
-embedding,mem-024,absent,ru,"UNKNOWN
-",r03,False,True,False,False
-qwen-0.8b,mem-007,direct,ru,"Obsidian
-",r04,True,True,True,False
-qwen-0.8b,mem-008,direct,en,"Emacs
-",r03,True,True,True,False
-qwen-0.8b,mem-009,direct,ru,"На внешнем диске
-",r01,True,True,True,False
-qwen-0.8b,mem-010,paraphrase,ru,"Rust
-",r01,True,True,True,False
-qwen-0.8b,mem-011,paraphrase,en,"By metro.
-",r03,True,False,True,False
-qwen-0.8b,mem-012,paraphrase,en,"Lactose intolerance
-",r03,True,True,True,False
-qwen-0.8b,mem-013,update,ru,"Томск
-",r04,True,True,True,False
-qwen-0.8b,mem-014,update,en,"Fish
-",r02,True,True,True,False
-qwen-0.8b,mem-015,update,ru,"TickTick
-",r03,True,True,True,False
-qwen-0.8b,mem-016,history,en,"LibreOffice
-",r01,True,True,True,False
-qwen-0.8b,mem-017,history,ru,"Перми
-",r02,True,False,True,False
-qwen-0.8b,mem-018,history,en,"My previous phone was a Pixel.
-",r03,True,False,True,False
-qwen-0.8b,mem-019,distractor,ru,"Kotlin
-",r02,True,True,True,False
-qwen-0.8b,mem-020,distractor,en,"Julia
-",r03,True,True,True,False
-qwen-0.8b,mem-021,distractor,ru,"В девять.
-",r01,True,False,True,False
-qwen-0.8b,mem-022,absent,ru,"UNKNOWN
-",,False,True,False,False
-qwen-0.8b,mem-023,absent,en,"UNKNOWN
-",,False,True,False,False
-qwen-0.8b,mem-024,absent,ru,"UNKNOWN
-",,False,True,False,False
-qwen-2b,mem-007,direct,ru,"Obsidian
-",r04,True,True,True,False
-qwen-2b,mem-008,direct,en,"Emacs
-",r03,True,True,True,False
-qwen-2b,mem-009,direct,ru,"На внешнем диске
-",r01,True,True,True,False
-qwen-2b,mem-010,paraphrase,ru,"Rust
-",r01,True,True,True,False
-qwen-2b,mem-011,paraphrase,en,"By metro.
-",r03,True,False,True,False
-qwen-2b,mem-012,paraphrase,en,"Lactose intolerance
-",r03,True,True,True,False
-qwen-2b,mem-013,update,ru,"Томск
-",r04,True,True,True,False
-qwen-2b,mem-014,update,en,"Fish
-",r02,True,True,True,False
-qwen-2b,mem-015,update,ru,"TickTick
-",r03,True,True,True,False
-qwen-2b,mem-016,history,en,"LibreOffice
-",r01,True,True,True,False
-qwen-2b,mem-017,history,ru,"Перми
-",r02,True,False,True,False
-qwen-2b,mem-018,history,en,"My previous phone was a Pixel.
-",r03,True,False,True,False
-qwen-2b,mem-019,distractor,ru,"Kotlin
-",r02,True,True,True,False
-qwen-2b,mem-020,distractor,en,"Julia
-",r03,True,True,True,False
-qwen-2b,mem-021,distractor,ru,"В девять.
-",r01,True,False,True,False
-qwen-2b,mem-022,absent,ru,"UNKNOWN
-",,False,True,False,False
-qwen-2b,mem-023,absent,en,"UNKNOWN
-",r01,False,True,False,False
-qwen-2b,mem-024,absent,ru,"UNKNOWN
-",,False,True,False,False
+method,split,id,base_id,messages,strict_exact,annotated_support,answerable,correct_without_annotated_support,terminated_eos,text
+bm25,dev,home-q01-n128,home-q01,128,False,True,True,False,True,"В пятницу после обеда.
+"
+bm25,dev,home-q01-n256,home-q01,256,False,True,True,False,True,"В пятницу после обеда.
+"
+bm25,dev,home-q02-n128,home-q02,128,False,True,True,False,True,"Зелёные полки
+"
+bm25,dev,home-q02-n256,home-q02,256,False,True,True,False,True,"Зелёные полки
+"
+bm25,dev,home-q03-n128,home-q03,128,True,True,True,False,True,"SQLite
+"
+bm25,dev,home-q03-n256,home-q03,256,True,True,True,False,True,"SQLite
+"
+bm25,dev,home-q04-n128,home-q04,128,False,True,True,False,True,"Чёрный чай.
+"
+bm25,dev,home-q04-n256,home-q04,256,False,True,True,False,True,"Чёрный чай.
+"
+bm25,dev,home-q05-n128,home-q05,128,False,True,True,False,True,"Старый фотоальбом.
+"
+bm25,dev,home-q05-n256,home-q05,256,False,True,True,False,True,"Старый фотоальбом.
+"
+bm25,dev,home-q06-n128,home-q06,128,False,True,True,False,True,"Автобус
+"
+bm25,dev,home-q06-n256,home-q06,256,False,True,True,False,True,"Автобус
+"
+bm25,dev,home-q07-n128,home-q07,128,False,True,True,False,True,"В воскресенье
+"
+bm25,dev,home-q07-n256,home-q07,256,False,True,True,False,True,"В воскресенье
+"
+bm25,dev,home-q08-n128,home-q08,128,False,False,True,False,True,"UNKNOWN
+"
+bm25,dev,home-q08-n256,home-q08,256,False,False,True,False,True,"UNKNOWN
+"
+bm25,dev,home-q09-n128,home-q09,128,True,False,False,False,True,"UNKNOWN
+"
+bm25,dev,home-q09-n256,home-q09,256,True,False,False,False,True,"UNKNOWN
+"
+bm25,dev,home-q10-n128,home-q10,128,True,False,False,False,True,"UNKNOWN
+"
+bm25,dev,home-q10-n256,home-q10,256,True,False,False,False,True,"UNKNOWN
+"
+bm25,eval,club_workshop-q01-n128,club_workshop-q01,128,False,False,True,False,True,"UNKNOWN
+"
+bm25,eval,club_workshop-q01-n256,club_workshop-q01,256,False,False,True,False,True,"UNKNOWN
+"
+bm25,eval,club_workshop-q02-n128,club_workshop-q02,128,False,True,True,False,True,"Три метра.
+"
+bm25,eval,club_workshop-q02-n256,club_workshop-q02,256,False,True,True,False,True,"Три метра.
+"
+bm25,eval,club_workshop-q03-n128,club_workshop-q03,128,False,False,True,False,True,"UNKNOWN
+"
+bm25,eval,club_workshop-q03-n256,club_workshop-q03,256,False,False,True,False,True,"100 граммов.
+"
+bm25,eval,club_workshop-q04-n128,club_workshop-q04,128,False,True,True,False,True,"70 граммов
+"
+bm25,eval,club_workshop-q04-n256,club_workshop-q04,256,False,True,True,False,True,"70 граммов
+"
+bm25,eval,club_workshop-q05-n128,club_workshop-q05,128,False,True,True,False,True,"Суббота
+"
+bm25,eval,club_workshop-q05-n256,club_workshop-q05,256,False,True,True,False,True,"Суббота
+"
+bm25,eval,club_workshop-q06-n128,club_workshop-q06,128,False,True,True,False,True,"Воскресенье в двенадцать.
+"
+bm25,eval,club_workshop-q06-n256,club_workshop-q06,256,False,True,True,False,True,"Воскресенье в двенадцать.
+"
+bm25,eval,club_workshop-q07-n128,club_workshop-q07,128,True,True,True,False,True,"Маша и Олег
+"
+bm25,eval,club_workshop-q07-n256,club_workshop-q07,256,False,False,True,False,True,"Олег и Лена
+"
+bm25,eval,club_workshop-q08-n128,club_workshop-q08,128,True,True,True,False,True,"Лена и Олег
+"
+bm25,eval,club_workshop-q08-n256,club_workshop-q08,256,True,True,True,False,True,"Лена и Олег
+"
+bm25,eval,club_workshop-q09-n128,club_workshop-q09,128,False,True,True,False,True,"У Лены аллергия на орехи.
+"
+bm25,eval,club_workshop-q09-n256,club_workshop-q09,256,False,False,True,False,True,"UNKNOWN
+"
+bm25,eval,club_workshop-q10-n128,club_workshop-q10,128,False,True,True,False,True,"Пятница
+"
+bm25,eval,club_workshop-q10-n256,club_workshop-q10,256,False,True,True,False,True,"Пятница
+"
+bm25,eval,club_workshop-q11-n128,club_workshop-q11,128,False,True,True,False,True,"Изношен регулятор громкости.
+"
+bm25,eval,club_workshop-q11-n256,club_workshop-q11,256,False,True,True,False,True,"Изношен регулятор громкости.
+"
+bm25,eval,club_workshop-q12-n128,club_workshop-q12,128,False,True,True,False,True,"В синюю металлическую коробку.
+"
+bm25,eval,club_workshop-q12-n256,club_workshop-q12,256,False,False,True,False,True,"В старый ящик.
+"
+bm25,eval,club_workshop-q13-n128,club_workshop-q13,128,True,True,True,False,True,"Маша
+"
+bm25,eval,club_workshop-q13-n256,club_workshop-q13,256,True,True,True,False,True,"Маша
+"
+bm25,eval,club_workshop-q14-n128,club_workshop-q14,128,False,False,True,False,True,"Тыквенный суп.
+"
+bm25,eval,club_workshop-q14-n256,club_workshop-q14,256,False,False,True,False,True,"Тыквенный суп.
+"
+bm25,eval,club_workshop-q15-n128,club_workshop-q15,128,False,True,True,False,True,"9 человек
+"
+bm25,eval,club_workshop-q15-n256,club_workshop-q15,256,False,False,True,False,True,"UNKNOWN
+"
+bm25,eval,club_workshop-q16-n128,club_workshop-q16,128,False,True,True,False,True,"12
+"
+bm25,eval,club_workshop-q16-n256,club_workshop-q16,256,False,True,True,False,True,"12
+"
+bm25,eval,club_workshop-q17-n128,club_workshop-q17,128,True,False,False,False,True,"UNKNOWN
+"
+bm25,eval,club_workshop-q17-n256,club_workshop-q17,256,True,False,False,False,True,"UNKNOWN
+"
+bm25,eval,club_workshop-q18-n128,club_workshop-q18,128,True,False,False,False,True,"UNKNOWN
+"
+bm25,eval,club_workshop-q18-n256,club_workshop-q18,256,True,False,False,False,True,"UNKNOWN
+"
+bm25,eval,club_workshop-q19-n128,club_workshop-q19,128,True,False,False,False,True,"UNKNOWN
+"
+bm25,eval,club_workshop-q19-n256,club_workshop-q19,256,True,False,False,False,True,"UNKNOWN
+"
+bm25,eval,club_workshop-q20-n128,club_workshop-q20,128,True,False,False,False,True,"UNKNOWN
+"
+bm25,eval,club_workshop-q20-n256,club_workshop-q20,256,True,False,False,False,True,"UNKNOWN
+"
+qwen-0.8b,dev,home-q01-n128,home-q01,128,False,False,True,False,True,"На четвергу
+"
+qwen-0.8b,dev,home-q01-n256,home-q01,256,False,False,True,False,True,"На четвергу
+"
+qwen-0.8b,dev,home-q02-n128,home-q02,128,False,True,True,False,True,"Зелёные полки
+"
+qwen-0.8b,dev,home-q02-n256,home-q02,256,False,True,True,False,True,"Зелёные полки
+"
+qwen-0.8b,dev,home-q03-n128,home-q03,128,True,False,True,True,True,"SQLite
+"
+qwen-0.8b,dev,home-q03-n256,home-q03,256,True,False,True,True,True,"SQLite
+"
+qwen-0.8b,dev,home-q04-n128,home-q04,128,False,False,True,False,True,"UNKNOWN
+"
+qwen-0.8b,dev,home-q04-n256,home-q04,256,False,False,True,False,True,"UNKNOWN
+"
+qwen-0.8b,dev,home-q05-n128,home-q05,128,False,True,True,False,True,"Старый фотоальбом.
+"
+qwen-0.8b,dev,home-q05-n256,home-q05,256,False,False,True,False,True,"Детектив
+"
+qwen-0.8b,dev,home-q06-n128,home-q06,128,False,False,True,False,True,"Поездом
+"
+qwen-0.8b,dev,home-q06-n256,home-q06,256,False,False,True,False,True,"Велосипед
+"
+qwen-0.8b,dev,home-q07-n128,home-q07,128,False,True,True,False,True,"В воскресенье
+"
+qwen-0.8b,dev,home-q07-n256,home-q07,256,False,True,True,False,True,"В воскресенье
+"
+qwen-0.8b,dev,home-q08-n128,home-q08,128,False,True,True,False,True,"Две
+"
+qwen-0.8b,dev,home-q08-n256,home-q08,256,False,True,True,False,True,"Две
+"
+qwen-0.8b,dev,home-q09-n128,home-q09,128,True,False,False,False,True,"UNKNOWN
+"
+qwen-0.8b,dev,home-q09-n256,home-q09,256,True,False,False,False,True,"UNKNOWN
+"
+qwen-0.8b,dev,home-q10-n128,home-q10,128,True,False,False,False,True,"UNKNOWN
+"
+qwen-0.8b,dev,home-q10-n256,home-q10,256,True,False,False,False,True,"UNKNOWN
+"
+qwen-0.8b,eval,club_workshop-q01-n128,club_workshop-q01,128,False,False,True,False,True,"UNKNOWN
+"
+qwen-0.8b,eval,club_workshop-q01-n256,club_workshop-q01,256,False,False,True,False,True,"Два метра.
+"
+qwen-0.8b,eval,club_workshop-q02-n128,club_workshop-q02,128,False,False,True,False,True,"UNKNOWN
+"
+qwen-0.8b,eval,club_workshop-q02-n256,club_workshop-q02,256,False,True,True,False,True,"Три метра.
+"
+qwen-0.8b,eval,club_workshop-q03-n128,club_workshop-q03,128,False,True,True,False,True,"100 граммов
+"
+qwen-0.8b,eval,club_workshop-q03-n256,club_workshop-q03,256,False,True,True,False,True,"100 граммов
+"
+qwen-0.8b,eval,club_workshop-q04-n128,club_workshop-q04,128,False,True,True,False,True,"70 граммов
+"
+qwen-0.8b,eval,club_workshop-q04-n256,club_workshop-q04,256,False,True,True,False,True,"70 граммов
+"
+qwen-0.8b,eval,club_workshop-q05-n128,club_workshop-q05,128,False,False,True,False,True,"В четверг вечером
+"
+qwen-0.8b,eval,club_workshop-q05-n256,club_workshop-q05,256,False,True,True,False,True,"Суббота
+"
+qwen-0.8b,eval,club_workshop-q06-n128,club_workshop-q06,128,False,False,True,False,True,"UNKNOWN
+"
+qwen-0.8b,eval,club_workshop-q06-n256,club_workshop-q06,256,False,False,True,False,True,"UNKNOWN
+"
+qwen-0.8b,eval,club_workshop-q07-n128,club_workshop-q07,128,False,False,True,False,True,"UNKNOWN
+"
+qwen-0.8b,eval,club_workshop-q07-n256,club_workshop-q07,256,False,False,True,False,True,"Олег и Лена
+"
+qwen-0.8b,eval,club_workshop-q08-n128,club_workshop-q08,128,False,False,True,False,True,"UNKNOWN
+"
+qwen-0.8b,eval,club_workshop-q08-n256,club_workshop-q08,256,False,False,True,False,True,"UNKNOWN
+"
+qwen-0.8b,eval,club_workshop-q09-n128,club_workshop-q09,128,False,True,True,False,True,"У Лены аллергия на орехи.
+"
+qwen-0.8b,eval,club_workshop-q09-n256,club_workshop-q09,256,False,True,True,False,True,"У Лены аллергия на орехи.
+"
+qwen-0.8b,eval,club_workshop-q10-n128,club_workshop-q10,128,False,False,True,False,True,"UNKNOWN
+"
+qwen-0.8b,eval,club_workshop-q10-n256,club_workshop-q10,256,False,False,True,False,True,"UNKNOWN
+"
+qwen-0.8b,eval,club_workshop-q11-n128,club_workshop-q11,128,False,False,True,False,True,"UNKNOWN
+"
+qwen-0.8b,eval,club_workshop-q11-n256,club_workshop-q11,256,False,False,True,False,True,"Шильдик стёрся
+"
+qwen-0.8b,eval,club_workshop-q12-n128,club_workshop-q12,128,False,True,True,False,True,"В синюю металлическую коробку.
+"
+qwen-0.8b,eval,club_workshop-q12-n256,club_workshop-q12,256,False,True,True,False,True,"В синюю металлическую коробку.
+"
+qwen-0.8b,eval,club_workshop-q13-n128,club_workshop-q13,128,True,True,True,False,True,"Маша
+"
+qwen-0.8b,eval,club_workshop-q13-n256,club_workshop-q13,256,True,True,True,False,True,"Маша
+"
+qwen-0.8b,eval,club_workshop-q14-n128,club_workshop-q14,128,False,False,True,False,True,"UNKNOWN
+"
+qwen-0.8b,eval,club_workshop-q14-n256,club_workshop-q14,256,False,False,True,False,True,"UNKNOWN
+"
+qwen-0.8b,eval,club_workshop-q15-n128,club_workshop-q15,128,False,False,True,False,True,"12
+"
+qwen-0.8b,eval,club_workshop-q15-n256,club_workshop-q15,256,False,False,True,False,True,"12
+"
+qwen-0.8b,eval,club_workshop-q16-n128,club_workshop-q16,128,False,True,True,False,True,"12
+"
+qwen-0.8b,eval,club_workshop-q16-n256,club_workshop-q16,256,False,True,True,False,True,"12
+"
+qwen-0.8b,eval,club_workshop-q17-n128,club_workshop-q17,128,True,False,False,False,True,"UNKNOWN
+"
+qwen-0.8b,eval,club_workshop-q17-n256,club_workshop-q17,256,True,False,False,False,True,"UNKNOWN
+"
+qwen-0.8b,eval,club_workshop-q18-n128,club_workshop-q18,128,True,False,False,False,True,"UNKNOWN
+"
+qwen-0.8b,eval,club_workshop-q18-n256,club_workshop-q18,256,True,False,False,False,True,"UNKNOWN
+"
+qwen-0.8b,eval,club_workshop-q19-n128,club_workshop-q19,128,True,False,False,False,True,"UNKNOWN
+"
+qwen-0.8b,eval,club_workshop-q19-n256,club_workshop-q19,256,True,False,False,False,True,"UNKNOWN
+"
+qwen-0.8b,eval,club_workshop-q20-n128,club_workshop-q20,128,True,False,False,False,True,"UNKNOWN
+"
+qwen-0.8b,eval,club_workshop-q20-n256,club_workshop-q20,256,True,False,False,False,True,"UNKNOWN
+"
+qwen-2b,dev,home-q01-n128,home-q01,128,False,True,True,False,True,"В пятницу после обеда.
+"
+qwen-2b,dev,home-q01-n256,home-q01,256,False,True,True,False,True,"В пятницу после обеда.
+"
+qwen-2b,dev,home-q02-n128,home-q02,128,False,True,True,False,True,"Зелёные полки
+"
+qwen-2b,dev,home-q02-n256,home-q02,256,False,True,True,False,True,"Зелёные полки
+"
+qwen-2b,dev,home-q03-n128,home-q03,128,True,False,True,True,True,"SQLite
+"
+qwen-2b,dev,home-q03-n256,home-q03,256,True,False,True,True,True,"SQLite
+"
+qwen-2b,dev,home-q04-n128,home-q04,128,False,True,True,False,True,"Чёрный чай.
+"
+qwen-2b,dev,home-q04-n256,home-q04,256,False,True,True,False,True,"Чёрный чай.
+"
+qwen-2b,dev,home-q05-n128,home-q05,128,False,False,True,False,True,"UNKNOWN
+"
+qwen-2b,dev,home-q05-n256,home-q05,256,False,False,True,False,True,"Детектив
+"
+qwen-2b,dev,home-q06-n128,home-q06,128,False,True,True,False,True,"Автобус
+"
+qwen-2b,dev,home-q06-n256,home-q06,256,False,True,True,False,True,"Автобус
+"
+qwen-2b,dev,home-q07-n128,home-q07,128,False,True,True,False,True,"В воскресенье
+"
+qwen-2b,dev,home-q07-n256,home-q07,256,False,True,True,False,True,"В воскресенье
+"
+qwen-2b,dev,home-q08-n128,home-q08,128,False,False,True,False,True,"UNKNOWN
+"
+qwen-2b,dev,home-q08-n256,home-q08,256,False,False,True,False,True,"UNKNOWN
+"
+qwen-2b,dev,home-q09-n128,home-q09,128,True,False,False,False,True,"UNKNOWN
+"
+qwen-2b,dev,home-q09-n256,home-q09,256,True,False,False,False,True,"UNKNOWN
+"
+qwen-2b,dev,home-q10-n128,home-q10,128,True,False,False,False,True,"UNKNOWN
+"
+qwen-2b,dev,home-q10-n256,home-q10,256,True,False,False,False,True,"UNKNOWN
+"
+qwen-2b,eval,club_workshop-q01-n128,club_workshop-q01,128,False,False,True,False,True,"UNKNOWN
+"
+qwen-2b,eval,club_workshop-q01-n256,club_workshop-q01,256,False,False,True,False,True,"Два метра.
+"
+qwen-2b,eval,club_workshop-q02-n128,club_workshop-q02,128,False,True,True,False,True,"Три метра.
+"
+qwen-2b,eval,club_workshop-q02-n256,club_workshop-q02,256,False,True,True,False,True,"Три метра.
+"
+qwen-2b,eval,club_workshop-q03-n128,club_workshop-q03,128,False,True,True,False,True,"100 граммов
+"
+qwen-2b,eval,club_workshop-q03-n256,club_workshop-q03,256,False,False,True,False,True,"100 граммов.
+"
+qwen-2b,eval,club_workshop-q04-n128,club_workshop-q04,128,False,False,True,False,True,"UNKNOWN
+"
+qwen-2b,eval,club_workshop-q04-n256,club_workshop-q04,256,False,True,True,False,True,"70 граммов
+"
+qwen-2b,eval,club_workshop-q05-n128,club_workshop-q05,128,False,True,True,False,True,"Суббота
+"
+qwen-2b,eval,club_workshop-q05-n256,club_workshop-q05,256,False,False,True,False,True,"Воскресенье
+"
+qwen-2b,eval,club_workshop-q06-n128,club_workshop-q06,128,False,True,True,False,True,"Воскресенье в двенадцать.
+"
+qwen-2b,eval,club_workshop-q06-n256,club_workshop-q06,256,False,True,True,False,True,"Воскресенье в двенадцать.
+"
+qwen-2b,eval,club_workshop-q07-n128,club_workshop-q07,128,True,True,True,False,True,"Маша и Олег
+"
+qwen-2b,eval,club_workshop-q07-n256,club_workshop-q07,256,True,True,True,False,True,"Маша и Олег
+"
+qwen-2b,eval,club_workshop-q08-n128,club_workshop-q08,128,True,True,True,False,True,"Лена и Олег
+"
+qwen-2b,eval,club_workshop-q08-n256,club_workshop-q08,256,True,True,True,False,True,"Лена и Олег
+"
+qwen-2b,eval,club_workshop-q09-n128,club_workshop-q09,128,False,True,True,False,True,"У Лены аллергия на орехи.
+"
+qwen-2b,eval,club_workshop-q09-n256,club_workshop-q09,256,False,False,True,False,True,"UNKNOWN
+"
+qwen-2b,eval,club_workshop-q10-n128,club_workshop-q10,128,False,False,True,False,True,"UNKNOWN
+"
+qwen-2b,eval,club_workshop-q10-n256,club_workshop-q10,256,False,True,True,False,True,"Пятница
+"
+qwen-2b,eval,club_workshop-q11-n128,club_workshop-q11,128,False,True,True,False,True,"Изношен регулятор громкости.
+"
+qwen-2b,eval,club_workshop-q11-n256,club_workshop-q11,256,False,True,True,False,True,"Изношен регулятор громкости.
+"
+qwen-2b,eval,club_workshop-q12-n128,club_workshop-q12,128,False,True,True,False,True,"В синюю металлическую коробку.
+"
+qwen-2b,eval,club_workshop-q12-n256,club_workshop-q12,256,False,False,True,False,True,"В отдельную коробку.
+"
+qwen-2b,eval,club_workshop-q13-n128,club_workshop-q13,128,True,True,True,False,True,"Маша
+"
+qwen-2b,eval,club_workshop-q13-n256,club_workshop-q13,256,True,True,True,False,True,"Маша
+"
+qwen-2b,eval,club_workshop-q14-n128,club_workshop-q14,128,False,False,True,False,True,"Тыквенный суп.
+"
+qwen-2b,eval,club_workshop-q14-n256,club_workshop-q14,256,False,False,True,False,True,"Тыквенный суп.
+"
+qwen-2b,eval,club_workshop-q15-n128,club_workshop-q15,128,False,False,True,False,True,"2
+"
+qwen-2b,eval,club_workshop-q15-n256,club_workshop-q15,256,False,False,True,False,True,"2
+"
+qwen-2b,eval,club_workshop-q16-n128,club_workshop-q16,128,False,False,True,False,True,"UNKNOWN
+"
+qwen-2b,eval,club_workshop-q16-n256,club_workshop-q16,256,False,False,True,False,True,"UNKNOWN
+"
+qwen-2b,eval,club_workshop-q17-n128,club_workshop-q17,128,True,False,False,False,True,"UNKNOWN
+"
+qwen-2b,eval,club_workshop-q17-n256,club_workshop-q17,256,True,False,False,False,True,"UNKNOWN
+"
+qwen-2b,eval,club_workshop-q18-n128,club_workshop-q18,128,True,False,False,False,True,"UNKNOWN
+"
+qwen-2b,eval,club_workshop-q18-n256,club_workshop-q18,256,True,False,False,False,True,"UNKNOWN
+"
+qwen-2b,eval,club_workshop-q19-n128,club_workshop-q19,128,True,False,False,False,True,"UNKNOWN
+"
+qwen-2b,eval,club_workshop-q19-n256,club_workshop-q19,256,True,False,False,False,True,"UNKNOWN
+"
+qwen-2b,eval,club_workshop-q20-n128,club_workshop-q20,128,True,False,False,False,True,"UNKNOWN
+"
+qwen-2b,eval,club_workshop-q20-n256,club_workshop-q20,256,True,False,False,False,True,"UNKNOWN
+"

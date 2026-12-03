@@ -1,0 +1,275 @@
+{
+  "audit": "passed",
+  "retrieval_outputs": 180,
+  "model_search_calls": 825,
+  "reader_outputs": 180,
+  "scope": "Independent lexical ranks, hierarchy transitions/grades, input length reconstruction and output decoding, disk hashes and pilot/reader linkage. No inference rerun or independent semantic validation. Actual in-memory weights, actual input token IDs and GPU isolation are not independently established.",
+  "summary": [
+    {
+      "method": "bm25",
+      "split": "dev",
+      "messages": 128,
+      "answerable": 8,
+      "hit1": 7,
+      "hit3": 7,
+      "absent": 2,
+      "false_selection": 1,
+      "reader_cases": 10,
+      "reader_exact": 3,
+      "calls": 0,
+      "invalid_calls": 0,
+      "incomplete_calls": 0,
+      "loss_levels": {}
+    },
+    {
+      "method": "bm25",
+      "split": "dev",
+      "messages": 256,
+      "answerable": 8,
+      "hit1": 7,
+      "hit3": 7,
+      "absent": 2,
+      "false_selection": 1,
+      "reader_cases": 10,
+      "reader_exact": 3,
+      "calls": 0,
+      "invalid_calls": 0,
+      "incomplete_calls": 0,
+      "loss_levels": {}
+    },
+    {
+      "method": "bm25",
+      "split": "eval",
+      "messages": 128,
+      "answerable": 16,
+      "hit1": 13,
+      "hit3": 16,
+      "absent": 4,
+      "false_selection": 4,
+      "reader_cases": 20,
+      "reader_exact": 7,
+      "calls": 0,
+      "invalid_calls": 0,
+      "incomplete_calls": 0,
+      "loss_levels": {}
+    },
+    {
+      "method": "bm25",
+      "split": "eval",
+      "messages": 256,
+      "answerable": 16,
+      "hit1": 9,
+      "hit3": 13,
+      "absent": 4,
+      "false_selection": 4,
+      "reader_cases": 20,
+      "reader_exact": 6,
+      "calls": 0,
+      "invalid_calls": 0,
+      "incomplete_calls": 0,
+      "loss_levels": {}
+    },
+    {
+      "method": "qwen-0.8b",
+      "split": "dev",
+      "messages": 128,
+      "answerable": 8,
+      "hit1": 4,
+      "hit3": null,
+      "absent": 2,
+      "false_selection": 0,
+      "reader_cases": 10,
+      "reader_exact": 3,
+      "calls": 47,
+      "invalid_calls": 1,
+      "incomplete_calls": 0,
+      "loss_levels": {
+        "1": 2,
+        "0": 2
+      }
+    },
+    {
+      "method": "qwen-0.8b",
+      "split": "dev",
+      "messages": 256,
+      "answerable": 8,
+      "hit1": 3,
+      "hit3": null,
+      "absent": 2,
+      "false_selection": 0,
+      "reader_cases": 10,
+      "reader_exact": 3,
+      "calls": 91,
+      "invalid_calls": 2,
+      "incomplete_calls": 0,
+      "loss_levels": {
+        "1": 2,
+        "0": 3
+      }
+    },
+    {
+      "method": "qwen-0.8b",
+      "split": "eval",
+      "messages": 128,
+      "answerable": 16,
+      "hit1": 6,
+      "hit3": null,
+      "absent": 4,
+      "false_selection": 1,
+      "reader_cases": 20,
+      "reader_exact": 5,
+      "calls": 95,
+      "invalid_calls": 4,
+      "incomplete_calls": 0,
+      "loss_levels": {
+        "0": 6,
+        "1": 4
+      }
+    },
+    {
+      "method": "qwen-0.8b",
+      "split": "eval",
+      "messages": 256,
+      "answerable": 16,
+      "hit1": 8,
+      "hit3": null,
+      "absent": 4,
+      "false_selection": 1,
+      "reader_cases": 20,
+      "reader_exact": 5,
+      "calls": 183,
+      "invalid_calls": 4,
+      "incomplete_calls": 0,
+      "loss_levels": {
+        "0": 4,
+        "1": 4
+      }
+    },
+    {
+      "method": "qwen-2b",
+      "split": "dev",
+      "messages": 128,
+      "answerable": 8,
+      "hit1": 5,
+      "hit3": null,
+      "absent": 2,
+      "false_selection": 0,
+      "reader_cases": 10,
+      "reader_exact": 3,
+      "calls": 48,
+      "invalid_calls": 0,
+      "incomplete_calls": 0,
+      "loss_levels": {
+        "0": 2,
+        "1": 1
+      }
+    },
+    {
+      "method": "qwen-2b",
+      "split": "dev",
+      "messages": 256,
+      "answerable": 8,
+      "hit1": 5,
+      "hit3": null,
+      "absent": 2,
+      "false_selection": 0,
+      "reader_cases": 10,
+      "reader_exact": 3,
+      "calls": 88,
+      "invalid_calls": 0,
+      "incomplete_calls": 0,
+      "loss_levels": {
+        "0": 3
+      }
+    },
+    {
+      "method": "qwen-2b",
+      "split": "eval",
+      "messages": 128,
+      "answerable": 16,
+      "hit1": 10,
+      "hit3": null,
+      "absent": 4,
+      "false_selection": 0,
+      "reader_cases": 20,
+      "reader_exact": 7,
+      "calls": 94,
+      "invalid_calls": 3,
+      "incomplete_calls": 0,
+      "loss_levels": {
+        "0": 5,
+        "1": 1
+      }
+    },
+    {
+      "method": "qwen-2b",
+      "split": "eval",
+      "messages": 256,
+      "answerable": 16,
+      "hit1": 8,
+      "hit3": null,
+      "absent": 4,
+      "false_selection": 0,
+      "reader_cases": 20,
+      "reader_exact": 7,
+      "calls": 179,
+      "invalid_calls": 2,
+      "incomplete_calls": 0,
+      "loss_levels": {
+        "0": 5,
+        "1": 2,
+        "2": 1
+      }
+    }
+  ],
+  "paired": [
+    {
+      "method": "bm25",
+      "split": "dev",
+      "pairs": 8,
+      "gains": 0,
+      "losses": 0,
+      "ties": 8
+    },
+    {
+      "method": "bm25",
+      "split": "eval",
+      "pairs": 16,
+      "gains": 0,
+      "losses": 4,
+      "ties": 12
+    },
+    {
+      "method": "qwen-0.8b",
+      "split": "dev",
+      "pairs": 8,
+      "gains": 0,
+      "losses": 1,
+      "ties": 7
+    },
+    {
+      "method": "qwen-0.8b",
+      "split": "eval",
+      "pairs": 16,
+      "gains": 2,
+      "losses": 0,
+      "ties": 14
+    },
+    {
+      "method": "qwen-2b",
+      "split": "dev",
+      "pairs": 8,
+      "gains": 0,
+      "losses": 0,
+      "ties": 8
+    },
+    {
+      "method": "qwen-2b",
+      "split": "eval",
+      "pairs": 16,
+      "gains": 2,
+      "losses": 4,
+      "ties": 10
+    }
+  ]
+}

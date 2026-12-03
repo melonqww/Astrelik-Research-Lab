@@ -1,0 +1,66 @@
+{
+  "gpu": "NVIDIA RTX 4060 Ti 8 GiB",
+  "observed_preflight_free_mib": 6425,
+  "observed_preflight_gpu_utilization_percent": 46,
+  "timing_scope": "Case wall time excludes model loading; background GPU activity was not isolated. Peak allocation is PyTorch only.",
+  "eval_stats": [
+    {
+      "method": "bm25",
+      "messages": 128,
+      "cases": 20,
+      "case_wall_seconds_sum": 0.01093689999106573,
+      "calls": 0,
+      "max_input_tokens": 0,
+      "max_peak_allocated_bytes": 0
+    },
+    {
+      "method": "bm25",
+      "messages": 256,
+      "cases": 20,
+      "case_wall_seconds_sum": 0.02286140000796877,
+      "calls": 0,
+      "max_input_tokens": 0,
+      "max_peak_allocated_bytes": 0
+    },
+    {
+      "method": "qwen-0.8b",
+      "messages": 128,
+      "cases": 20,
+      "case_wall_seconds_sum": 26.285059000008914,
+      "calls": 95,
+      "max_input_tokens": 941,
+      "max_peak_allocated_bytes": 1890381824
+    },
+    {
+      "method": "qwen-0.8b",
+      "messages": 256,
+      "cases": 20,
+      "case_wall_seconds_sum": 47.25686080000014,
+      "calls": 183,
+      "max_input_tokens": 933,
+      "max_peak_allocated_bytes": 1890166272
+    },
+    {
+      "method": "qwen-2b",
+      "messages": 128,
+      "cases": 20,
+      "case_wall_seconds_sum": 27.416335500005516,
+      "calls": 94,
+      "max_input_tokens": 941,
+      "max_peak_allocated_bytes": 4587771392
+    },
+    {
+      "method": "qwen-2b",
+      "messages": 256,
+      "cases": 20,
+      "case_wall_seconds_sum": 51.036327900004835,
+      "calls": 179,
+      "max_input_tokens": 933,
+      "max_peak_allocated_bytes": 4587588608
+    }
+  ],
+  "reader_outputs": 180,
+  "reader_eos": 180,
+  "reader_max_input": 284,
+  "reader_max_output": 15
+}

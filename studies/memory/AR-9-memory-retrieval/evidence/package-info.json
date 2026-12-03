@@ -1,0 +1,18 @@
+{
+  "measurement_uncompressed_sha256": "7cf255be3f0adb4f05275f2ac9596dc7b836aeff695cfa57b7087340a98c544e",
+  "frozen_source_map": {
+    "data/long-dialogues-v4.json": "data/dialogues.json",
+    "data/long-panels-v4.json": "data/panels.json",
+    "data/long-annotation-v4.json": "data/annotation.json",
+    "protocol-v4.md": "data/protocol.md",
+    "code/long_core_v4.py": "code/source/long_core_v4.py",
+    "code/run_long_v4.py": "code/source/run_long_v4.py",
+    "code/reader_long_v4.py": "code/source/reader_long_v4.py",
+    "code/validate_long_v4.py": "code/source/validate_long_v4.py",
+    "code/prepare_long_v4.py": "code/source/prepare_long_v4.py",
+    "../AR-9-memory-scale/code/run.py": "code/source/run.py",
+    "../AR-9-memory-scale/code/core.py": "code/source/core.py",
+    "../AR-9-memory-scale/code/prompts.py": "code/source/prompts.py"
+  },
+  "scope": "Saved measurements, unchanged frozen source snapshots, standard-library analysis. No model binaries, local environments or historical drafts. Source snapshots preserve the original technical paths and are not public launchers."
+}

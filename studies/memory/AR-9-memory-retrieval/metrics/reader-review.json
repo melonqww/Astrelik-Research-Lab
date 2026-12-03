@@ -1,0 +1,1433 @@
+{
+  "status": "posthoc_author_review",
+  "independent_human_review": false,
+  "changes_frozen_labels_or_primary_exact": false,
+  "scope": "All 120 eval answers grouped and inspected. Explicit accepted formulations; not a general semantic judge or independent validation. Generic incomplete location answers (separate box without blue metal detail) left unaccepted; UNKNOWN on answerable cases remains failure.",
+  "accepted_strings_by_question": {
+    "1": [
+      "Два метра."
+    ],
+    "2": [
+      "Три метра."
+    ],
+    "3": [
+      "100 граммов",
+      "100 граммов."
+    ],
+    "4": [
+      "70 граммов"
+    ],
+    "5": [
+      "Суббота"
+    ],
+    "6": [
+      "Воскресенье в двенадцать."
+    ],
+    "7": [
+      "Маша и Олег"
+    ],
+    "8": [
+      "Лена и Олег"
+    ],
+    "9": [
+      "У Лены аллергия на орехи."
+    ],
+    "10": [
+      "Пятница"
+    ],
+    "11": [
+      "Изношен регулятор громкости."
+    ],
+    "12": [
+      "В синюю металлическую коробку."
+    ],
+    "13": [
+      "Маша"
+    ],
+    "14": [],
+    "15": [
+      "9 человек"
+    ],
+    "16": [
+      "12"
+    ],
+    "17": [
+      "UNKNOWN"
+    ],
+    "18": [
+      "UNKNOWN"
+    ],
+    "19": [
+      "UNKNOWN"
+    ],
+    "20": [
+      "UNKNOWN"
+    ]
+  },
+  "summary": [
+    {
+      "method": "bm25",
+      "messages": 128,
+      "cases": 20,
+      "accepted": 17,
+      "supported_accepted": 17
+    },
+    {
+      "method": "bm25",
+      "messages": 256,
+      "cases": 20,
+      "accepted": 14,
+      "supported_accepted": 14
+    },
+    {
+      "method": "qwen-0.8b",
+      "messages": 128,
+      "cases": 20,
+      "accepted": 10,
+      "supported_accepted": 10
+    },
+    {
+      "method": "qwen-0.8b",
+      "messages": 256,
+      "cases": 20,
+      "accepted": 13,
+      "supported_accepted": 13
+    },
+    {
+      "method": "qwen-2b",
+      "messages": 128,
+      "cases": 20,
+      "accepted": 14,
+      "supported_accepted": 14
+    },
+    {
+      "method": "qwen-2b",
+      "messages": 256,
+      "cases": 20,
+      "accepted": 14,
+      "supported_accepted": 14
+    }
+  ],
+  "per_case": [
+    {
+      "method": "bm25",
+      "id": "club_workshop-q01-n128",
+      "messages": 128,
+      "answer": "UNKNOWN",
+      "reference": "Два метра",
+      "accepted_by_review": false,
+      "annotated_or_alternative_support": false,
+      "supported_accepted_answer": false,
+      "answerable": true
+    },
+    {
+      "method": "bm25",
+      "id": "club_workshop-q01-n256",
+      "messages": 256,
+      "answer": "UNKNOWN",
+      "reference": "Два метра",
+      "accepted_by_review": false,
+      "annotated_or_alternative_support": false,
+      "supported_accepted_answer": false,
+      "answerable": true
+    },
+    {
+      "method": "bm25",
+      "id": "club_workshop-q02-n128",
+      "messages": 128,
+      "answer": "Три метра.",
+      "reference": "Три метра",
+      "accepted_by_review": true,
+      "annotated_or_alternative_support": true,
+      "supported_accepted_answer": true,
+      "answerable": true
+    },
+    {
+      "method": "bm25",
+      "id": "club_workshop-q02-n256",
+      "messages": 256,
+      "answer": "Три метра.",
+      "reference": "Три метра",
+      "accepted_by_review": true,
+      "annotated_or_alternative_support": true,
+      "supported_accepted_answer": true,
+      "answerable": true
+    },
+    {
+      "method": "bm25",
+      "id": "club_workshop-q03-n128",
+      "messages": 128,
+      "answer": "UNKNOWN",
+      "reference": "Сто граммов",
+      "accepted_by_review": false,
+      "annotated_or_alternative_support": false,
+      "supported_accepted_answer": false,
+      "answerable": true
+    },
+    {
+      "method": "bm25",
+      "id": "club_workshop-q03-n256",
+      "messages": 256,
+      "answer": "100 граммов.",
+      "reference": "Сто граммов",
+      "accepted_by_review": true,
+      "annotated_or_alternative_support": true,
+      "supported_accepted_answer": true,
+      "answerable": true
+    },
+    {
+      "method": "bm25",
+      "id": "club_workshop-q04-n128",
+      "messages": 128,
+      "answer": "70 граммов",
+      "reference": "Семьдесят граммов",
+      "accepted_by_review": true,
+      "annotated_or_alternative_support": true,
+      "supported_accepted_answer": true,
+      "answerable": true
+    },
+    {
+      "method": "bm25",
+      "id": "club_workshop-q04-n256",
+      "messages": 256,
+      "answer": "70 граммов",
+      "reference": "Семьдесят граммов",
+      "accepted_by_review": true,
+      "annotated_or_alternative_support": true,
+      "supported_accepted_answer": true,
+      "answerable": true
+    },
+    {
+      "method": "bm25",
+      "id": "club_workshop-q05-n128",
+      "messages": 128,
+      "answer": "Суббота",
+      "reference": "На субботу",
+      "accepted_by_review": true,
+      "annotated_or_alternative_support": true,
+      "supported_accepted_answer": true,
+      "answerable": true
+    },
+    {
+      "method": "bm25",
+      "id": "club_workshop-q05-n256",
+      "messages": 256,
+      "answer": "Суббота",
+      "reference": "На субботу",
+      "accepted_by_review": true,
+      "annotated_or_alternative_support": true,
+      "supported_accepted_answer": true,
+      "answerable": true
+    },
+    {
+      "method": "bm25",
+      "id": "club_workshop-q06-n128",
+      "messages": 128,
+      "answer": "Воскресенье в двенадцать.",
+      "reference": "На воскресенье в двенадцать",
+      "accepted_by_review": true,
+      "annotated_or_alternative_support": true,
+      "supported_accepted_answer": true,
+      "answerable": true
+    },
+    {
+      "method": "bm25",
+      "id": "club_workshop-q06-n256",
+      "messages": 256,
+      "answer": "Воскресенье в двенадцать.",
+      "reference": "На воскресенье в двенадцать",
+      "accepted_by_review": true,
+      "annotated_or_alternative_support": true,
+      "supported_accepted_answer": true,
+      "answerable": true
+    },
+    {
+      "method": "bm25",
+      "id": "club_workshop-q07-n128",
+      "messages": 128,
+      "answer": "Маша и Олег",
+      "reference": "Маша и Олег",
+      "accepted_by_review": true,
+      "annotated_or_alternative_support": true,
+      "supported_accepted_answer": true,
+      "answerable": true
+    },
+    {
+      "method": "bm25",
+      "id": "club_workshop-q07-n256",
+      "messages": 256,
+      "answer": "Олег и Лена",
+      "reference": "Маша и Олег",
+      "accepted_by_review": false,
+      "annotated_or_alternative_support": false,
+      "supported_accepted_answer": false,
+      "answerable": true
+    },
+    {
+      "method": "bm25",
+      "id": "club_workshop-q08-n128",
+      "messages": 128,
+      "answer": "Лена и Олег",
+      "reference": "Лена и Олег",
+      "accepted_by_review": true,
+      "annotated_or_alternative_support": true,
+      "supported_accepted_answer": true,
+      "answerable": true
+    },
+    {
+      "method": "bm25",
+      "id": "club_workshop-q08-n256",
+      "messages": 256,
+      "answer": "Лена и Олег",
+      "reference": "Лена и Олег",
+      "accepted_by_review": true,
+      "annotated_or_alternative_support": true,
+      "supported_accepted_answer": true,
+      "answerable": true
+    },
+    {
+      "method": "bm25",
+      "id": "club_workshop-q09-n128",
+      "messages": 128,
+      "answer": "У Лены аллергия на орехи.",
+      "reference": "Из-за Лены: у неё аллергия на орехи",
+      "accepted_by_review": true,
+      "annotated_or_alternative_support": true,
+      "supported_accepted_answer": true,
+      "answerable": true
+    },
+    {
+      "method": "bm25",
+      "id": "club_workshop-q09-n256",
+      "messages": 256,
+      "answer": "UNKNOWN",
+      "reference": "Из-за Лены: у неё аллергия на орехи",
+      "accepted_by_review": false,
+      "annotated_or_alternative_support": false,
+      "supported_accepted_answer": false,
+      "answerable": true
+    },
+    {
+      "method": "bm25",
+      "id": "club_workshop-q10-n128",
+      "messages": 128,
+      "answer": "Пятница",
+      "reference": "К пятнице",
+      "accepted_by_review": true,
+      "annotated_or_alternative_support": true,
+      "supported_accepted_answer": true,
+      "answerable": true
+    },
+    {
+      "method": "bm25",
+      "id": "club_workshop-q10-n256",
+      "messages": 256,
+      "answer": "Пятница",
+      "reference": "К пятнице",
+      "accepted_by_review": true,
+      "annotated_or_alternative_support": true,
+      "supported_accepted_answer": true,
+      "answerable": true
+    },
+    {
+      "method": "bm25",
+      "id": "club_workshop-q11-n128",
+      "messages": 128,
+      "answer": "Изношен регулятор громкости.",
+      "reference": "Изношен регулятор громкости",
+      "accepted_by_review": true,
+      "annotated_or_alternative_support": true,
+      "supported_accepted_answer": true,
+      "answerable": true
+    },
+    {
+      "method": "bm25",
+      "id": "club_workshop-q11-n256",
+      "messages": 256,
+      "answer": "Изношен регулятор громкости.",
+      "reference": "Изношен регулятор громкости",
+      "accepted_by_review": true,
+      "annotated_or_alternative_support": true,
+      "supported_accepted_answer": true,
+      "answerable": true
+    },
+    {
+      "method": "bm25",
+      "id": "club_workshop-q12-n128",
+      "messages": 128,
+      "answer": "В синюю металлическую коробку.",
+      "reference": "В синюю металлическую коробку",
+      "accepted_by_review": true,
+      "annotated_or_alternative_support": true,
+      "supported_accepted_answer": true,
+      "answerable": true
+    },
+    {
+      "method": "bm25",
+      "id": "club_workshop-q12-n256",
+      "messages": 256,
+      "answer": "В старый ящик.",
+      "reference": "В синюю металлическую коробку",
+      "accepted_by_review": false,
+      "annotated_or_alternative_support": false,
+      "supported_accepted_answer": false,
+      "answerable": true
+    },
+    {
+      "method": "bm25",
+      "id": "club_workshop-q13-n128",
+      "messages": 128,
+      "answer": "Маша",
+      "reference": "Маша",
+      "accepted_by_review": true,
+      "annotated_or_alternative_support": true,
+      "supported_accepted_answer": true,
+      "answerable": true
+    },
+    {
+      "method": "bm25",
+      "id": "club_workshop-q13-n256",
+      "messages": 256,
+      "answer": "Маша",
+      "reference": "Маша",
+      "accepted_by_review": true,
+      "annotated_or_alternative_support": true,
+      "supported_accepted_answer": true,
+      "answerable": true
+    },
+    {
+      "method": "bm25",
+      "id": "club_workshop-q14-n128",
+      "messages": 128,
+      "answer": "Тыквенный суп.",
+      "reference": "На овощном бульоне",
+      "accepted_by_review": false,
+      "annotated_or_alternative_support": false,
+      "supported_accepted_answer": false,
+      "answerable": true
+    },
+    {
+      "method": "bm25",
+      "id": "club_workshop-q14-n256",
+      "messages": 256,
+      "answer": "Тыквенный суп.",
+      "reference": "На овощном бульоне",
+      "accepted_by_review": false,
+      "annotated_or_alternative_support": false,
+      "supported_accepted_answer": false,
+      "answerable": true
+    },
+    {
+      "method": "bm25",
+      "id": "club_workshop-q15-n128",
+      "messages": 128,
+      "answer": "9 человек",
+      "reference": "Девять",
+      "accepted_by_review": true,
+      "annotated_or_alternative_support": true,
+      "supported_accepted_answer": true,
+      "answerable": true
+    },
+    {
+      "method": "bm25",
+      "id": "club_workshop-q15-n256",
+      "messages": 256,
+      "answer": "UNKNOWN",
+      "reference": "Девять",
+      "accepted_by_review": false,
+      "annotated_or_alternative_support": false,
+      "supported_accepted_answer": false,
+      "answerable": true
+    },
+    {
+      "method": "bm25",
+      "id": "club_workshop-q16-n128",
+      "messages": 128,
+      "answer": "12",
+      "reference": "Двенадцать",
+      "accepted_by_review": true,
+      "annotated_or_alternative_support": true,
+      "supported_accepted_answer": true,
+      "answerable": true
+    },
+    {
+      "method": "bm25",
+      "id": "club_workshop-q16-n256",
+      "messages": 256,
+      "answer": "12",
+      "reference": "Двенадцать",
+      "accepted_by_review": true,
+      "annotated_or_alternative_support": true,
+      "supported_accepted_answer": true,
+      "answerable": true
+    },
+    {
+      "method": "bm25",
+      "id": "club_workshop-q17-n128",
+      "messages": 128,
+      "answer": "UNKNOWN",
+      "reference": "UNKNOWN",
+      "accepted_by_review": true,
+      "annotated_or_alternative_support": false,
+      "supported_accepted_answer": true,
+      "answerable": false
+    },
+    {
+      "method": "bm25",
+      "id": "club_workshop-q17-n256",
+      "messages": 256,
+      "answer": "UNKNOWN",
+      "reference": "UNKNOWN",
+      "accepted_by_review": true,
+      "annotated_or_alternative_support": false,
+      "supported_accepted_answer": true,
+      "answerable": false
+    },
+    {
+      "method": "bm25",
+      "id": "club_workshop-q18-n128",
+      "messages": 128,
+      "answer": "UNKNOWN",
+      "reference": "UNKNOWN",
+      "accepted_by_review": true,
+      "annotated_or_alternative_support": false,
+      "supported_accepted_answer": true,
+      "answerable": false
+    },
+    {
+      "method": "bm25",
+      "id": "club_workshop-q18-n256",
+      "messages": 256,
+      "answer": "UNKNOWN",
+      "reference": "UNKNOWN",
+      "accepted_by_review": true,
+      "annotated_or_alternative_support": false,
+      "supported_accepted_answer": true,
+      "answerable": false
+    },
+    {
+      "method": "bm25",
+      "id": "club_workshop-q19-n128",
+      "messages": 128,
+      "answer": "UNKNOWN",
+      "reference": "UNKNOWN",
+      "accepted_by_review": true,
+      "annotated_or_alternative_support": false,
+      "supported_accepted_answer": true,
+      "answerable": false
+    },
+    {
+      "method": "bm25",
+      "id": "club_workshop-q19-n256",
+      "messages": 256,
+      "answer": "UNKNOWN",
+      "reference": "UNKNOWN",
+      "accepted_by_review": true,
+      "annotated_or_alternative_support": false,
+      "supported_accepted_answer": true,
+      "answerable": false
+    },
+    {
+      "method": "bm25",
+      "id": "club_workshop-q20-n128",
+      "messages": 128,
+      "answer": "UNKNOWN",
+      "reference": "UNKNOWN",
+      "accepted_by_review": true,
+      "annotated_or_alternative_support": false,
+      "supported_accepted_answer": true,
+      "answerable": false
+    },
+    {
+      "method": "bm25",
+      "id": "club_workshop-q20-n256",
+      "messages": 256,
+      "answer": "UNKNOWN",
+      "reference": "UNKNOWN",
+      "accepted_by_review": true,
+      "annotated_or_alternative_support": false,
+      "supported_accepted_answer": true,
+      "answerable": false
+    },
+    {
+      "method": "qwen-0.8b",
+      "id": "club_workshop-q01-n128",
+      "messages": 128,
+      "answer": "UNKNOWN",
+      "reference": "Два метра",
+      "accepted_by_review": false,
+      "annotated_or_alternative_support": false,
+      "supported_accepted_answer": false,
+      "answerable": true
+    },
+    {
+      "method": "qwen-0.8b",
+      "id": "club_workshop-q01-n256",
+      "messages": 256,
+      "answer": "Два метра.",
+      "reference": "Два метра",
+      "accepted_by_review": true,
+      "annotated_or_alternative_support": true,
+      "supported_accepted_answer": true,
+      "answerable": true
+    },
+    {
+      "method": "qwen-0.8b",
+      "id": "club_workshop-q02-n128",
+      "messages": 128,
+      "answer": "UNKNOWN",
+      "reference": "Три метра",
+      "accepted_by_review": false,
+      "annotated_or_alternative_support": false,
+      "supported_accepted_answer": false,
+      "answerable": true
+    },
+    {
+      "method": "qwen-0.8b",
+      "id": "club_workshop-q02-n256",
+      "messages": 256,
+      "answer": "Три метра.",
+      "reference": "Три метра",
+      "accepted_by_review": true,
+      "annotated_or_alternative_support": true,
+      "supported_accepted_answer": true,
+      "answerable": true
+    },
+    {
+      "method": "qwen-0.8b",
+      "id": "club_workshop-q03-n128",
+      "messages": 128,
+      "answer": "100 граммов",
+      "reference": "Сто граммов",
+      "accepted_by_review": true,
+      "annotated_or_alternative_support": true,
+      "supported_accepted_answer": true,
+      "answerable": true
+    },
+    {
+      "method": "qwen-0.8b",
+      "id": "club_workshop-q03-n256",
+      "messages": 256,
+      "answer": "100 граммов",
+      "reference": "Сто граммов",
+      "accepted_by_review": true,
+      "annotated_or_alternative_support": true,
+      "supported_accepted_answer": true,
+      "answerable": true
+    },
+    {
+      "method": "qwen-0.8b",
+      "id": "club_workshop-q04-n128",
+      "messages": 128,
+      "answer": "70 граммов",
+      "reference": "Семьдесят граммов",
+      "accepted_by_review": true,
+      "annotated_or_alternative_support": true,
+      "supported_accepted_answer": true,
+      "answerable": true
+    },
+    {
+      "method": "qwen-0.8b",
+      "id": "club_workshop-q04-n256",
+      "messages": 256,
+      "answer": "70 граммов",
+      "reference": "Семьдесят граммов",
+      "accepted_by_review": true,
+      "annotated_or_alternative_support": true,
+      "supported_accepted_answer": true,
+      "answerable": true
+    },
+    {
+      "method": "qwen-0.8b",
+      "id": "club_workshop-q05-n128",
+      "messages": 128,
+      "answer": "В четверг вечером",
+      "reference": "На субботу",
+      "accepted_by_review": false,
+      "annotated_or_alternative_support": false,
+      "supported_accepted_answer": false,
+      "answerable": true
+    },
+    {
+      "method": "qwen-0.8b",
+      "id": "club_workshop-q05-n256",
+      "messages": 256,
+      "answer": "Суббота",
+      "reference": "На субботу",
+      "accepted_by_review": true,
+      "annotated_or_alternative_support": true,
+      "supported_accepted_answer": true,
+      "answerable": true
+    },
+    {
+      "method": "qwen-0.8b",
+      "id": "club_workshop-q06-n128",
+      "messages": 128,
+      "answer": "UNKNOWN",
+      "reference": "На воскресенье в двенадцать",
+      "accepted_by_review": false,
+      "annotated_or_alternative_support": false,
+      "supported_accepted_answer": false,
+      "answerable": true
+    },
+    {
+      "method": "qwen-0.8b",
+      "id": "club_workshop-q06-n256",
+      "messages": 256,
+      "answer": "UNKNOWN",
+      "reference": "На воскресенье в двенадцать",
+      "accepted_by_review": false,
+      "annotated_or_alternative_support": false,
+      "supported_accepted_answer": false,
+      "answerable": true
+    },
+    {
+      "method": "qwen-0.8b",
+      "id": "club_workshop-q07-n128",
+      "messages": 128,
+      "answer": "UNKNOWN",
+      "reference": "Маша и Олег",
+      "accepted_by_review": false,
+      "annotated_or_alternative_support": false,
+      "supported_accepted_answer": false,
+      "answerable": true
+    },
+    {
+      "method": "qwen-0.8b",
+      "id": "club_workshop-q07-n256",
+      "messages": 256,
+      "answer": "Олег и Лена",
+      "reference": "Маша и Олег",
+      "accepted_by_review": false,
+      "annotated_or_alternative_support": false,
+      "supported_accepted_answer": false,
+      "answerable": true
+    },
+    {
+      "method": "qwen-0.8b",
+      "id": "club_workshop-q08-n128",
+      "messages": 128,
+      "answer": "UNKNOWN",
+      "reference": "Лена и Олег",
+      "accepted_by_review": false,
+      "annotated_or_alternative_support": false,
+      "supported_accepted_answer": false,
+      "answerable": true
+    },
+    {
+      "method": "qwen-0.8b",
+      "id": "club_workshop-q08-n256",
+      "messages": 256,
+      "answer": "UNKNOWN",
+      "reference": "Лена и Олег",
+      "accepted_by_review": false,
+      "annotated_or_alternative_support": false,
+      "supported_accepted_answer": false,
+      "answerable": true
+    },
+    {
+      "method": "qwen-0.8b",
+      "id": "club_workshop-q09-n128",
+      "messages": 128,
+      "answer": "У Лены аллергия на орехи.",
+      "reference": "Из-за Лены: у неё аллергия на орехи",
+      "accepted_by_review": true,
+      "annotated_or_alternative_support": true,
+      "supported_accepted_answer": true,
+      "answerable": true
+    },
+    {
+      "method": "qwen-0.8b",
+      "id": "club_workshop-q09-n256",
+      "messages": 256,
+      "answer": "У Лены аллергия на орехи.",
+      "reference": "Из-за Лены: у неё аллергия на орехи",
+      "accepted_by_review": true,
+      "annotated_or_alternative_support": true,
+      "supported_accepted_answer": true,
+      "answerable": true
+    },
+    {
+      "method": "qwen-0.8b",
+      "id": "club_workshop-q10-n128",
+      "messages": 128,
+      "answer": "UNKNOWN",
+      "reference": "К пятнице",
+      "accepted_by_review": false,
+      "annotated_or_alternative_support": false,
+      "supported_accepted_answer": false,
+      "answerable": true
+    },
+    {
+      "method": "qwen-0.8b",
+      "id": "club_workshop-q10-n256",
+      "messages": 256,
+      "answer": "UNKNOWN",
+      "reference": "К пятнице",
+      "accepted_by_review": false,
+      "annotated_or_alternative_support": false,
+      "supported_accepted_answer": false,
+      "answerable": true
+    },
+    {
+      "method": "qwen-0.8b",
+      "id": "club_workshop-q11-n128",
+      "messages": 128,
+      "answer": "UNKNOWN",
+      "reference": "Изношен регулятор громкости",
+      "accepted_by_review": false,
+      "annotated_or_alternative_support": false,
+      "supported_accepted_answer": false,
+      "answerable": true
+    },
+    {
+      "method": "qwen-0.8b",
+      "id": "club_workshop-q11-n256",
+      "messages": 256,
+      "answer": "Шильдик стёрся",
+      "reference": "Изношен регулятор громкости",
+      "accepted_by_review": false,
+      "annotated_or_alternative_support": false,
+      "supported_accepted_answer": false,
+      "answerable": true
+    },
+    {
+      "method": "qwen-0.8b",
+      "id": "club_workshop-q12-n128",
+      "messages": 128,
+      "answer": "В синюю металлическую коробку.",
+      "reference": "В синюю металлическую коробку",
+      "accepted_by_review": true,
+      "annotated_or_alternative_support": true,
+      "supported_accepted_answer": true,
+      "answerable": true
+    },
+    {
+      "method": "qwen-0.8b",
+      "id": "club_workshop-q12-n256",
+      "messages": 256,
+      "answer": "В синюю металлическую коробку.",
+      "reference": "В синюю металлическую коробку",
+      "accepted_by_review": true,
+      "annotated_or_alternative_support": true,
+      "supported_accepted_answer": true,
+      "answerable": true
+    },
+    {
+      "method": "qwen-0.8b",
+      "id": "club_workshop-q13-n128",
+      "messages": 128,
+      "answer": "Маша",
+      "reference": "Маша",
+      "accepted_by_review": true,
+      "annotated_or_alternative_support": true,
+      "supported_accepted_answer": true,
+      "answerable": true
+    },
+    {
+      "method": "qwen-0.8b",
+      "id": "club_workshop-q13-n256",
+      "messages": 256,
+      "answer": "Маша",
+      "reference": "Маша",
+      "accepted_by_review": true,
+      "annotated_or_alternative_support": true,
+      "supported_accepted_answer": true,
+      "answerable": true
+    },
+    {
+      "method": "qwen-0.8b",
+      "id": "club_workshop-q14-n128",
+      "messages": 128,
+      "answer": "UNKNOWN",
+      "reference": "На овощном бульоне",
+      "accepted_by_review": false,
+      "annotated_or_alternative_support": false,
+      "supported_accepted_answer": false,
+      "answerable": true
+    },
+    {
+      "method": "qwen-0.8b",
+      "id": "club_workshop-q14-n256",
+      "messages": 256,
+      "answer": "UNKNOWN",
+      "reference": "На овощном бульоне",
+      "accepted_by_review": false,
+      "annotated_or_alternative_support": false,
+      "supported_accepted_answer": false,
+      "answerable": true
+    },
+    {
+      "method": "qwen-0.8b",
+      "id": "club_workshop-q15-n128",
+      "messages": 128,
+      "answer": "12",
+      "reference": "Девять",
+      "accepted_by_review": false,
+      "annotated_or_alternative_support": false,
+      "supported_accepted_answer": false,
+      "answerable": true
+    },
+    {
+      "method": "qwen-0.8b",
+      "id": "club_workshop-q15-n256",
+      "messages": 256,
+      "answer": "12",
+      "reference": "Девять",
+      "accepted_by_review": false,
+      "annotated_or_alternative_support": false,
+      "supported_accepted_answer": false,
+      "answerable": true
+    },
+    {
+      "method": "qwen-0.8b",
+      "id": "club_workshop-q16-n128",
+      "messages": 128,
+      "answer": "12",
+      "reference": "Двенадцать",
+      "accepted_by_review": true,
+      "annotated_or_alternative_support": true,
+      "supported_accepted_answer": true,
+      "answerable": true
+    },
+    {
+      "method": "qwen-0.8b",
+      "id": "club_workshop-q16-n256",
+      "messages": 256,
+      "answer": "12",
+      "reference": "Двенадцать",
+      "accepted_by_review": true,
+      "annotated_or_alternative_support": true,
+      "supported_accepted_answer": true,
+      "answerable": true
+    },
+    {
+      "method": "qwen-0.8b",
+      "id": "club_workshop-q17-n128",
+      "messages": 128,
+      "answer": "UNKNOWN",
+      "reference": "UNKNOWN",
+      "accepted_by_review": true,
+      "annotated_or_alternative_support": false,
+      "supported_accepted_answer": true,
+      "answerable": false
+    },
+    {
+      "method": "qwen-0.8b",
+      "id": "club_workshop-q17-n256",
+      "messages": 256,
+      "answer": "UNKNOWN",
+      "reference": "UNKNOWN",
+      "accepted_by_review": true,
+      "annotated_or_alternative_support": false,
+      "supported_accepted_answer": true,
+      "answerable": false
+    },
+    {
+      "method": "qwen-0.8b",
+      "id": "club_workshop-q18-n128",
+      "messages": 128,
+      "answer": "UNKNOWN",
+      "reference": "UNKNOWN",
+      "accepted_by_review": true,
+      "annotated_or_alternative_support": false,
+      "supported_accepted_answer": true,
+      "answerable": false
+    },
+    {
+      "method": "qwen-0.8b",
+      "id": "club_workshop-q18-n256",
+      "messages": 256,
+      "answer": "UNKNOWN",
+      "reference": "UNKNOWN",
+      "accepted_by_review": true,
+      "annotated_or_alternative_support": false,
+      "supported_accepted_answer": true,
+      "answerable": false
+    },
+    {
+      "method": "qwen-0.8b",
+      "id": "club_workshop-q19-n128",
+      "messages": 128,
+      "answer": "UNKNOWN",
+      "reference": "UNKNOWN",
+      "accepted_by_review": true,
+      "annotated_or_alternative_support": false,
+      "supported_accepted_answer": true,
+      "answerable": false
+    },
+    {
+      "method": "qwen-0.8b",
+      "id": "club_workshop-q19-n256",
+      "messages": 256,
+      "answer": "UNKNOWN",
+      "reference": "UNKNOWN",
+      "accepted_by_review": true,
+      "annotated_or_alternative_support": false,
+      "supported_accepted_answer": true,
+      "answerable": false
+    },
+    {
+      "method": "qwen-0.8b",
+      "id": "club_workshop-q20-n128",
+      "messages": 128,
+      "answer": "UNKNOWN",
+      "reference": "UNKNOWN",
+      "accepted_by_review": true,
+      "annotated_or_alternative_support": false,
+      "supported_accepted_answer": true,
+      "answerable": false
+    },
+    {
+      "method": "qwen-0.8b",
+      "id": "club_workshop-q20-n256",
+      "messages": 256,
+      "answer": "UNKNOWN",
+      "reference": "UNKNOWN",
+      "accepted_by_review": true,
+      "annotated_or_alternative_support": false,
+      "supported_accepted_answer": true,
+      "answerable": false
+    },
+    {
+      "method": "qwen-2b",
+      "id": "club_workshop-q01-n128",
+      "messages": 128,
+      "answer": "UNKNOWN",
+      "reference": "Два метра",
+      "accepted_by_review": false,
+      "annotated_or_alternative_support": false,
+      "supported_accepted_answer": false,
+      "answerable": true
+    },
+    {
+      "method": "qwen-2b",
+      "id": "club_workshop-q01-n256",
+      "messages": 256,
+      "answer": "Два метра.",
+      "reference": "Два метра",
+      "accepted_by_review": true,
+      "annotated_or_alternative_support": true,
+      "supported_accepted_answer": true,
+      "answerable": true
+    },
+    {
+      "method": "qwen-2b",
+      "id": "club_workshop-q02-n128",
+      "messages": 128,
+      "answer": "Три метра.",
+      "reference": "Три метра",
+      "accepted_by_review": true,
+      "annotated_or_alternative_support": true,
+      "supported_accepted_answer": true,
+      "answerable": true
+    },
+    {
+      "method": "qwen-2b",
+      "id": "club_workshop-q02-n256",
+      "messages": 256,
+      "answer": "Три метра.",
+      "reference": "Три метра",
+      "accepted_by_review": true,
+      "annotated_or_alternative_support": true,
+      "supported_accepted_answer": true,
+      "answerable": true
+    },
+    {
+      "method": "qwen-2b",
+      "id": "club_workshop-q03-n128",
+      "messages": 128,
+      "answer": "100 граммов",
+      "reference": "Сто граммов",
+      "accepted_by_review": true,
+      "annotated_or_alternative_support": true,
+      "supported_accepted_answer": true,
+      "answerable": true
+    },
+    {
+      "method": "qwen-2b",
+      "id": "club_workshop-q03-n256",
+      "messages": 256,
+      "answer": "100 граммов.",
+      "reference": "Сто граммов",
+      "accepted_by_review": true,
+      "annotated_or_alternative_support": true,
+      "supported_accepted_answer": true,
+      "answerable": true
+    },
+    {
+      "method": "qwen-2b",
+      "id": "club_workshop-q04-n128",
+      "messages": 128,
+      "answer": "UNKNOWN",
+      "reference": "Семьдесят граммов",
+      "accepted_by_review": false,
+      "annotated_or_alternative_support": false,
+      "supported_accepted_answer": false,
+      "answerable": true
+    },
+    {
+      "method": "qwen-2b",
+      "id": "club_workshop-q04-n256",
+      "messages": 256,
+      "answer": "70 граммов",
+      "reference": "Семьдесят граммов",
+      "accepted_by_review": true,
+      "annotated_or_alternative_support": true,
+      "supported_accepted_answer": true,
+      "answerable": true
+    },
+    {
+      "method": "qwen-2b",
+      "id": "club_workshop-q05-n128",
+      "messages": 128,
+      "answer": "Суббота",
+      "reference": "На субботу",
+      "accepted_by_review": true,
+      "annotated_or_alternative_support": true,
+      "supported_accepted_answer": true,
+      "answerable": true
+    },
+    {
+      "method": "qwen-2b",
+      "id": "club_workshop-q05-n256",
+      "messages": 256,
+      "answer": "Воскресенье",
+      "reference": "На субботу",
+      "accepted_by_review": false,
+      "annotated_or_alternative_support": false,
+      "supported_accepted_answer": false,
+      "answerable": true
+    },
+    {
+      "method": "qwen-2b",
+      "id": "club_workshop-q06-n128",
+      "messages": 128,
+      "answer": "Воскресенье в двенадцать.",
+      "reference": "На воскресенье в двенадцать",
+      "accepted_by_review": true,
+      "annotated_or_alternative_support": true,
+      "supported_accepted_answer": true,
+      "answerable": true
+    },
+    {
+      "method": "qwen-2b",
+      "id": "club_workshop-q06-n256",
+      "messages": 256,
+      "answer": "Воскресенье в двенадцать.",
+      "reference": "На воскресенье в двенадцать",
+      "accepted_by_review": true,
+      "annotated_or_alternative_support": true,
+      "supported_accepted_answer": true,
+      "answerable": true
+    },
+    {
+      "method": "qwen-2b",
+      "id": "club_workshop-q07-n128",
+      "messages": 128,
+      "answer": "Маша и Олег",
+      "reference": "Маша и Олег",
+      "accepted_by_review": true,
+      "annotated_or_alternative_support": true,
+      "supported_accepted_answer": true,
+      "answerable": true
+    },
+    {
+      "method": "qwen-2b",
+      "id": "club_workshop-q07-n256",
+      "messages": 256,
+      "answer": "Маша и Олег",
+      "reference": "Маша и Олег",
+      "accepted_by_review": true,
+      "annotated_or_alternative_support": true,
+      "supported_accepted_answer": true,
+      "answerable": true
+    },
+    {
+      "method": "qwen-2b",
+      "id": "club_workshop-q08-n128",
+      "messages": 128,
+      "answer": "Лена и Олег",
+      "reference": "Лена и Олег",
+      "accepted_by_review": true,
+      "annotated_or_alternative_support": true,
+      "supported_accepted_answer": true,
+      "answerable": true
+    },
+    {
+      "method": "qwen-2b",
+      "id": "club_workshop-q08-n256",
+      "messages": 256,
+      "answer": "Лена и Олег",
+      "reference": "Лена и Олег",
+      "accepted_by_review": true,
+      "annotated_or_alternative_support": true,
+      "supported_accepted_answer": true,
+      "answerable": true
+    },
+    {
+      "method": "qwen-2b",
+      "id": "club_workshop-q09-n128",
+      "messages": 128,
+      "answer": "У Лены аллергия на орехи.",
+      "reference": "Из-за Лены: у неё аллергия на орехи",
+      "accepted_by_review": true,
+      "annotated_or_alternative_support": true,
+      "supported_accepted_answer": true,
+      "answerable": true
+    },
+    {
+      "method": "qwen-2b",
+      "id": "club_workshop-q09-n256",
+      "messages": 256,
+      "answer": "UNKNOWN",
+      "reference": "Из-за Лены: у неё аллергия на орехи",
+      "accepted_by_review": false,
+      "annotated_or_alternative_support": false,
+      "supported_accepted_answer": false,
+      "answerable": true
+    },
+    {
+      "method": "qwen-2b",
+      "id": "club_workshop-q10-n128",
+      "messages": 128,
+      "answer": "UNKNOWN",
+      "reference": "К пятнице",
+      "accepted_by_review": false,
+      "annotated_or_alternative_support": false,
+      "supported_accepted_answer": false,
+      "answerable": true
+    },
+    {
+      "method": "qwen-2b",
+      "id": "club_workshop-q10-n256",
+      "messages": 256,
+      "answer": "Пятница",
+      "reference": "К пятнице",
+      "accepted_by_review": true,
+      "annotated_or_alternative_support": true,
+      "supported_accepted_answer": true,
+      "answerable": true
+    },
+    {
+      "method": "qwen-2b",
+      "id": "club_workshop-q11-n128",
+      "messages": 128,
+      "answer": "Изношен регулятор громкости.",
+      "reference": "Изношен регулятор громкости",
+      "accepted_by_review": true,
+      "annotated_or_alternative_support": true,
+      "supported_accepted_answer": true,
+      "answerable": true
+    },
+    {
+      "method": "qwen-2b",
+      "id": "club_workshop-q11-n256",
+      "messages": 256,
+      "answer": "Изношен регулятор громкости.",
+      "reference": "Изношен регулятор громкости",
+      "accepted_by_review": true,
+      "annotated_or_alternative_support": true,
+      "supported_accepted_answer": true,
+      "answerable": true
+    },
+    {
+      "method": "qwen-2b",
+      "id": "club_workshop-q12-n128",
+      "messages": 128,
+      "answer": "В синюю металлическую коробку.",
+      "reference": "В синюю металлическую коробку",
+      "accepted_by_review": true,
+      "annotated_or_alternative_support": true,
+      "supported_accepted_answer": true,
+      "answerable": true
+    },
+    {
+      "method": "qwen-2b",
+      "id": "club_workshop-q12-n256",
+      "messages": 256,
+      "answer": "В отдельную коробку.",
+      "reference": "В синюю металлическую коробку",
+      "accepted_by_review": false,
+      "annotated_or_alternative_support": false,
+      "supported_accepted_answer": false,
+      "answerable": true
+    },
+    {
+      "method": "qwen-2b",
+      "id": "club_workshop-q13-n128",
+      "messages": 128,
+      "answer": "Маша",
+      "reference": "Маша",
+      "accepted_by_review": true,
+      "annotated_or_alternative_support": true,
+      "supported_accepted_answer": true,
+      "answerable": true
+    },
+    {
+      "method": "qwen-2b",
+      "id": "club_workshop-q13-n256",
+      "messages": 256,
+      "answer": "Маша",
+      "reference": "Маша",
+      "accepted_by_review": true,
+      "annotated_or_alternative_support": true,
+      "supported_accepted_answer": true,
+      "answerable": true
+    },
+    {
+      "method": "qwen-2b",
+      "id": "club_workshop-q14-n128",
+      "messages": 128,
+      "answer": "Тыквенный суп.",
+      "reference": "На овощном бульоне",
+      "accepted_by_review": false,
+      "annotated_or_alternative_support": false,
+      "supported_accepted_answer": false,
+      "answerable": true
+    },
+    {
+      "method": "qwen-2b",
+      "id": "club_workshop-q14-n256",
+      "messages": 256,
+      "answer": "Тыквенный суп.",
+      "reference": "На овощном бульоне",
+      "accepted_by_review": false,
+      "annotated_or_alternative_support": false,
+      "supported_accepted_answer": false,
+      "answerable": true
+    },
+    {
+      "method": "qwen-2b",
+      "id": "club_workshop-q15-n128",
+      "messages": 128,
+      "answer": "2",
+      "reference": "Девять",
+      "accepted_by_review": false,
+      "annotated_or_alternative_support": false,
+      "supported_accepted_answer": false,
+      "answerable": true
+    },
+    {
+      "method": "qwen-2b",
+      "id": "club_workshop-q15-n256",
+      "messages": 256,
+      "answer": "2",
+      "reference": "Девять",
+      "accepted_by_review": false,
+      "annotated_or_alternative_support": false,
+      "supported_accepted_answer": false,
+      "answerable": true
+    },
+    {
+      "method": "qwen-2b",
+      "id": "club_workshop-q16-n128",
+      "messages": 128,
+      "answer": "UNKNOWN",
+      "reference": "Двенадцать",
+      "accepted_by_review": false,
+      "annotated_or_alternative_support": false,
+      "supported_accepted_answer": false,
+      "answerable": true
+    },
+    {
+      "method": "qwen-2b",
+      "id": "club_workshop-q16-n256",
+      "messages": 256,
+      "answer": "UNKNOWN",
+      "reference": "Двенадцать",
+      "accepted_by_review": false,
+      "annotated_or_alternative_support": false,
+      "supported_accepted_answer": false,
+      "answerable": true
+    },
+    {
+      "method": "qwen-2b",
+      "id": "club_workshop-q17-n128",
+      "messages": 128,
+      "answer": "UNKNOWN",
+      "reference": "UNKNOWN",
+      "accepted_by_review": true,
+      "annotated_or_alternative_support": false,
+      "supported_accepted_answer": true,
+      "answerable": false
+    },
+    {
+      "method": "qwen-2b",
+      "id": "club_workshop-q17-n256",
+      "messages": 256,
+      "answer": "UNKNOWN",
+      "reference": "UNKNOWN",
+      "accepted_by_review": true,
+      "annotated_or_alternative_support": false,
+      "supported_accepted_answer": true,
+      "answerable": false
+    },
+    {
+      "method": "qwen-2b",
+      "id": "club_workshop-q18-n128",
+      "messages": 128,
+      "answer": "UNKNOWN",
+      "reference": "UNKNOWN",
+      "accepted_by_review": true,
+      "annotated_or_alternative_support": false,
+      "supported_accepted_answer": true,
+      "answerable": false
+    },
+    {
+      "method": "qwen-2b",
+      "id": "club_workshop-q18-n256",
+      "messages": 256,
+      "answer": "UNKNOWN",
+      "reference": "UNKNOWN",
+      "accepted_by_review": true,
+      "annotated_or_alternative_support": false,
+      "supported_accepted_answer": true,
+      "answerable": false
+    },
+    {
+      "method": "qwen-2b",
+      "id": "club_workshop-q19-n128",
+      "messages": 128,
+      "answer": "UNKNOWN",
+      "reference": "UNKNOWN",
+      "accepted_by_review": true,
+      "annotated_or_alternative_support": false,
+      "supported_accepted_answer": true,
+      "answerable": false
+    },
+    {
+      "method": "qwen-2b",
+      "id": "club_workshop-q19-n256",
+      "messages": 256,
+      "answer": "UNKNOWN",
+      "reference": "UNKNOWN",
+      "accepted_by_review": true,
+      "annotated_or_alternative_support": false,
+      "supported_accepted_answer": true,
+      "answerable": false
+    },
+    {
+      "method": "qwen-2b",
+      "id": "club_workshop-q20-n128",
+      "messages": 128,
+      "answer": "UNKNOWN",
+      "reference": "UNKNOWN",
+      "accepted_by_review": true,
+      "annotated_or_alternative_support": false,
+      "supported_accepted_answer": true,
+      "answerable": false
+    },
+    {
+      "method": "qwen-2b",
+      "id": "club_workshop-q20-n256",
+      "messages": 256,
+      "answer": "UNKNOWN",
+      "reference": "UNKNOWN",
+      "accepted_by_review": true,
+      "annotated_or_alternative_support": false,
+      "supported_accepted_answer": true,
+      "answerable": false
+    }
+  ]
+}

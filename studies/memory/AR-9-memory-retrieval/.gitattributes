@@ -1,4 +1,2 @@
-data/scenarios-v1.json -text whitespace=cr-at-eol
-data/protocol.md -text
-source/*.py -text
-metrics/reader.csv -text whitespace=cr-at-eol
+# Preserve published artifact bytes across platforms and core.autocrlf settings.
+* -text whitespace=cr-at-eol

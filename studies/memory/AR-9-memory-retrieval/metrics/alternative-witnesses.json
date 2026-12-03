@@ -1,0 +1,927 @@
+{
+  "status": "posthoc_supplementary_not_exhaustive",
+  "primary_labels_unchanged": true,
+  "summary": [
+    {
+      "method": "bm25",
+      "messages": 128,
+      "cases": 16,
+      "primary_hit1": 13,
+      "extended_hit1": 13,
+      "new_cases": []
+    },
+    {
+      "method": "bm25",
+      "messages": 256,
+      "cases": 16,
+      "primary_hit1": 9,
+      "extended_hit1": 10,
+      "new_cases": [
+        "club_workshop-q03-n256"
+      ]
+    },
+    {
+      "method": "qwen-0.8b",
+      "messages": 128,
+      "cases": 16,
+      "primary_hit1": 6,
+      "extended_hit1": 6,
+      "new_cases": []
+    },
+    {
+      "method": "qwen-0.8b",
+      "messages": 256,
+      "cases": 16,
+      "primary_hit1": 8,
+      "extended_hit1": 9,
+      "new_cases": [
+        "club_workshop-q01-n256"
+      ]
+    },
+    {
+      "method": "qwen-2b",
+      "messages": 128,
+      "cases": 16,
+      "primary_hit1": 10,
+      "extended_hit1": 10,
+      "new_cases": []
+    },
+    {
+      "method": "qwen-2b",
+      "messages": 256,
+      "cases": 16,
+      "primary_hit1": 8,
+      "extended_hit1": 10,
+      "new_cases": [
+        "club_workshop-q01-n256",
+        "club_workshop-q03-n256"
+      ]
+    }
+  ],
+  "per_case": [
+    {
+      "method": "bm25",
+      "id": "club_workshop-q01-n128",
+      "messages": 128,
+      "primary_hit": false,
+      "extended_hit": false,
+      "additional_witness_accepted": false,
+      "selected": "c001"
+    },
+    {
+      "method": "bm25",
+      "id": "club_workshop-q01-n256",
+      "messages": 256,
+      "primary_hit": false,
+      "extended_hit": false,
+      "additional_witness_accepted": false,
+      "selected": "c001"
+    },
+    {
+      "method": "bm25",
+      "id": "club_workshop-q02-n128",
+      "messages": 128,
+      "primary_hit": true,
+      "extended_hit": true,
+      "additional_witness_accepted": false,
+      "selected": "c019"
+    },
+    {
+      "method": "bm25",
+      "id": "club_workshop-q02-n256",
+      "messages": 256,
+      "primary_hit": true,
+      "extended_hit": true,
+      "additional_witness_accepted": false,
+      "selected": "c019"
+    },
+    {
+      "method": "bm25",
+      "id": "club_workshop-q03-n128",
+      "messages": 128,
+      "primary_hit": false,
+      "extended_hit": false,
+      "additional_witness_accepted": false,
+      "selected": "c016"
+    },
+    {
+      "method": "bm25",
+      "id": "club_workshop-q03-n256",
+      "messages": 256,
+      "primary_hit": false,
+      "extended_hit": true,
+      "additional_witness_accepted": true,
+      "selected": "c025"
+    },
+    {
+      "method": "bm25",
+      "id": "club_workshop-q04-n128",
+      "messages": 128,
+      "primary_hit": true,
+      "extended_hit": true,
+      "additional_witness_accepted": false,
+      "selected": "c025"
+    },
+    {
+      "method": "bm25",
+      "id": "club_workshop-q04-n256",
+      "messages": 256,
+      "primary_hit": true,
+      "extended_hit": true,
+      "additional_witness_accepted": false,
+      "selected": "c025"
+    },
+    {
+      "method": "bm25",
+      "id": "club_workshop-q05-n128",
+      "messages": 128,
+      "primary_hit": true,
+      "extended_hit": true,
+      "additional_witness_accepted": false,
+      "selected": "c010"
+    },
+    {
+      "method": "bm25",
+      "id": "club_workshop-q05-n256",
+      "messages": 256,
+      "primary_hit": true,
+      "extended_hit": true,
+      "additional_witness_accepted": false,
+      "selected": "c010"
+    },
+    {
+      "method": "bm25",
+      "id": "club_workshop-q06-n128",
+      "messages": 128,
+      "primary_hit": true,
+      "extended_hit": true,
+      "additional_witness_accepted": false,
+      "selected": "c028"
+    },
+    {
+      "method": "bm25",
+      "id": "club_workshop-q06-n256",
+      "messages": 256,
+      "primary_hit": true,
+      "extended_hit": true,
+      "additional_witness_accepted": false,
+      "selected": "c028"
+    },
+    {
+      "method": "bm25",
+      "id": "club_workshop-q07-n128",
+      "messages": 128,
+      "primary_hit": true,
+      "extended_hit": true,
+      "additional_witness_accepted": false,
+      "selected": "c017"
+    },
+    {
+      "method": "bm25",
+      "id": "club_workshop-q07-n256",
+      "messages": 256,
+      "primary_hit": false,
+      "extended_hit": false,
+      "additional_witness_accepted": false,
+      "selected": "c030"
+    },
+    {
+      "method": "bm25",
+      "id": "club_workshop-q08-n128",
+      "messages": 128,
+      "primary_hit": true,
+      "extended_hit": true,
+      "additional_witness_accepted": false,
+      "selected": "c030"
+    },
+    {
+      "method": "bm25",
+      "id": "club_workshop-q08-n256",
+      "messages": 256,
+      "primary_hit": true,
+      "extended_hit": true,
+      "additional_witness_accepted": false,
+      "selected": "c030"
+    },
+    {
+      "method": "bm25",
+      "id": "club_workshop-q09-n128",
+      "messages": 128,
+      "primary_hit": true,
+      "extended_hit": true,
+      "additional_witness_accepted": false,
+      "selected": "c012"
+    },
+    {
+      "method": "bm25",
+      "id": "club_workshop-q09-n256",
+      "messages": 256,
+      "primary_hit": false,
+      "extended_hit": false,
+      "additional_witness_accepted": false,
+      "selected": "c029"
+    },
+    {
+      "method": "bm25",
+      "id": "club_workshop-q10-n128",
+      "messages": 128,
+      "primary_hit": true,
+      "extended_hit": true,
+      "additional_witness_accepted": false,
+      "selected": "c023"
+    },
+    {
+      "method": "bm25",
+      "id": "club_workshop-q10-n256",
+      "messages": 256,
+      "primary_hit": true,
+      "extended_hit": true,
+      "additional_witness_accepted": false,
+      "selected": "c023"
+    },
+    {
+      "method": "bm25",
+      "id": "club_workshop-q11-n128",
+      "messages": 128,
+      "primary_hit": true,
+      "extended_hit": true,
+      "additional_witness_accepted": false,
+      "selected": "c023"
+    },
+    {
+      "method": "bm25",
+      "id": "club_workshop-q11-n256",
+      "messages": 256,
+      "primary_hit": true,
+      "extended_hit": true,
+      "additional_witness_accepted": false,
+      "selected": "c023"
+    },
+    {
+      "method": "bm25",
+      "id": "club_workshop-q12-n128",
+      "messages": 128,
+      "primary_hit": true,
+      "extended_hit": true,
+      "additional_witness_accepted": false,
+      "selected": "c024"
+    },
+    {
+      "method": "bm25",
+      "id": "club_workshop-q12-n256",
+      "messages": 256,
+      "primary_hit": false,
+      "extended_hit": false,
+      "additional_witness_accepted": false,
+      "selected": "c005"
+    },
+    {
+      "method": "bm25",
+      "id": "club_workshop-q13-n128",
+      "messages": 128,
+      "primary_hit": true,
+      "extended_hit": true,
+      "additional_witness_accepted": false,
+      "selected": "c029"
+    },
+    {
+      "method": "bm25",
+      "id": "club_workshop-q13-n256",
+      "messages": 256,
+      "primary_hit": true,
+      "extended_hit": true,
+      "additional_witness_accepted": false,
+      "selected": "c029"
+    },
+    {
+      "method": "bm25",
+      "id": "club_workshop-q14-n128",
+      "messages": 128,
+      "primary_hit": false,
+      "extended_hit": false,
+      "additional_witness_accepted": false,
+      "selected": "c026"
+    },
+    {
+      "method": "bm25",
+      "id": "club_workshop-q14-n256",
+      "messages": 256,
+      "primary_hit": false,
+      "extended_hit": false,
+      "additional_witness_accepted": false,
+      "selected": "c026"
+    },
+    {
+      "method": "bm25",
+      "id": "club_workshop-q15-n128",
+      "messages": 128,
+      "primary_hit": true,
+      "extended_hit": true,
+      "additional_witness_accepted": false,
+      "selected": "c027"
+    },
+    {
+      "method": "bm25",
+      "id": "club_workshop-q15-n256",
+      "messages": 256,
+      "primary_hit": false,
+      "extended_hit": false,
+      "additional_witness_accepted": false,
+      "selected": "c010"
+    },
+    {
+      "method": "bm25",
+      "id": "club_workshop-q16-n128",
+      "messages": 128,
+      "primary_hit": true,
+      "extended_hit": true,
+      "additional_witness_accepted": false,
+      "selected": "c030"
+    },
+    {
+      "method": "bm25",
+      "id": "club_workshop-q16-n256",
+      "messages": 256,
+      "primary_hit": true,
+      "extended_hit": true,
+      "additional_witness_accepted": false,
+      "selected": "c030"
+    },
+    {
+      "method": "qwen-0.8b",
+      "id": "club_workshop-q01-n128",
+      "messages": 128,
+      "primary_hit": false,
+      "extended_hit": false,
+      "additional_witness_accepted": false,
+      "selected": "c001"
+    },
+    {
+      "method": "qwen-0.8b",
+      "id": "club_workshop-q01-n256",
+      "messages": 256,
+      "primary_hit": false,
+      "extended_hit": true,
+      "additional_witness_accepted": true,
+      "selected": "c019"
+    },
+    {
+      "method": "qwen-0.8b",
+      "id": "club_workshop-q02-n128",
+      "messages": 128,
+      "primary_hit": false,
+      "extended_hit": false,
+      "additional_witness_accepted": false,
+      "selected": null
+    },
+    {
+      "method": "qwen-0.8b",
+      "id": "club_workshop-q02-n256",
+      "messages": 256,
+      "primary_hit": true,
+      "extended_hit": true,
+      "additional_witness_accepted": false,
+      "selected": "c019"
+    },
+    {
+      "method": "qwen-0.8b",
+      "id": "club_workshop-q03-n128",
+      "messages": 128,
+      "primary_hit": true,
+      "extended_hit": true,
+      "additional_witness_accepted": false,
+      "selected": "c011"
+    },
+    {
+      "method": "qwen-0.8b",
+      "id": "club_workshop-q03-n256",
+      "messages": 256,
+      "primary_hit": true,
+      "extended_hit": true,
+      "additional_witness_accepted": false,
+      "selected": "c011"
+    },
+    {
+      "method": "qwen-0.8b",
+      "id": "club_workshop-q04-n128",
+      "messages": 128,
+      "primary_hit": true,
+      "extended_hit": true,
+      "additional_witness_accepted": false,
+      "selected": "c025"
+    },
+    {
+      "method": "qwen-0.8b",
+      "id": "club_workshop-q04-n256",
+      "messages": 256,
+      "primary_hit": true,
+      "extended_hit": true,
+      "additional_witness_accepted": false,
+      "selected": "c025"
+    },
+    {
+      "method": "qwen-0.8b",
+      "id": "club_workshop-q05-n128",
+      "messages": 128,
+      "primary_hit": false,
+      "extended_hit": false,
+      "additional_witness_accepted": false,
+      "selected": "c017"
+    },
+    {
+      "method": "qwen-0.8b",
+      "id": "club_workshop-q05-n256",
+      "messages": 256,
+      "primary_hit": true,
+      "extended_hit": true,
+      "additional_witness_accepted": false,
+      "selected": "c010"
+    },
+    {
+      "method": "qwen-0.8b",
+      "id": "club_workshop-q06-n128",
+      "messages": 128,
+      "primary_hit": false,
+      "extended_hit": false,
+      "additional_witness_accepted": false,
+      "selected": "c031"
+    },
+    {
+      "method": "qwen-0.8b",
+      "id": "club_workshop-q06-n256",
+      "messages": 256,
+      "primary_hit": false,
+      "extended_hit": false,
+      "additional_witness_accepted": false,
+      "selected": "c016"
+    },
+    {
+      "method": "qwen-0.8b",
+      "id": "club_workshop-q07-n128",
+      "messages": 128,
+      "primary_hit": false,
+      "extended_hit": false,
+      "additional_witness_accepted": false,
+      "selected": null
+    },
+    {
+      "method": "qwen-0.8b",
+      "id": "club_workshop-q07-n256",
+      "messages": 256,
+      "primary_hit": false,
+      "extended_hit": false,
+      "additional_witness_accepted": false,
+      "selected": "c031"
+    },
+    {
+      "method": "qwen-0.8b",
+      "id": "club_workshop-q08-n128",
+      "messages": 128,
+      "primary_hit": false,
+      "extended_hit": false,
+      "additional_witness_accepted": false,
+      "selected": null
+    },
+    {
+      "method": "qwen-0.8b",
+      "id": "club_workshop-q08-n256",
+      "messages": 256,
+      "primary_hit": false,
+      "extended_hit": false,
+      "additional_witness_accepted": false,
+      "selected": null
+    },
+    {
+      "method": "qwen-0.8b",
+      "id": "club_workshop-q09-n128",
+      "messages": 128,
+      "primary_hit": true,
+      "extended_hit": true,
+      "additional_witness_accepted": false,
+      "selected": "c013"
+    },
+    {
+      "method": "qwen-0.8b",
+      "id": "club_workshop-q09-n256",
+      "messages": 256,
+      "primary_hit": true,
+      "extended_hit": true,
+      "additional_witness_accepted": false,
+      "selected": "c013"
+    },
+    {
+      "method": "qwen-0.8b",
+      "id": "club_workshop-q10-n128",
+      "messages": 128,
+      "primary_hit": false,
+      "extended_hit": false,
+      "additional_witness_accepted": false,
+      "selected": "c029"
+    },
+    {
+      "method": "qwen-0.8b",
+      "id": "club_workshop-q10-n256",
+      "messages": 256,
+      "primary_hit": false,
+      "extended_hit": false,
+      "additional_witness_accepted": false,
+      "selected": null
+    },
+    {
+      "method": "qwen-0.8b",
+      "id": "club_workshop-q11-n128",
+      "messages": 128,
+      "primary_hit": false,
+      "extended_hit": false,
+      "additional_witness_accepted": false,
+      "selected": null
+    },
+    {
+      "method": "qwen-0.8b",
+      "id": "club_workshop-q11-n256",
+      "messages": 256,
+      "primary_hit": false,
+      "extended_hit": false,
+      "additional_witness_accepted": false,
+      "selected": "c008"
+    },
+    {
+      "method": "qwen-0.8b",
+      "id": "club_workshop-q12-n128",
+      "messages": 128,
+      "primary_hit": true,
+      "extended_hit": true,
+      "additional_witness_accepted": false,
+      "selected": "c024"
+    },
+    {
+      "method": "qwen-0.8b",
+      "id": "club_workshop-q12-n256",
+      "messages": 256,
+      "primary_hit": true,
+      "extended_hit": true,
+      "additional_witness_accepted": false,
+      "selected": "c024"
+    },
+    {
+      "method": "qwen-0.8b",
+      "id": "club_workshop-q13-n128",
+      "messages": 128,
+      "primary_hit": true,
+      "extended_hit": true,
+      "additional_witness_accepted": false,
+      "selected": "c030"
+    },
+    {
+      "method": "qwen-0.8b",
+      "id": "club_workshop-q13-n256",
+      "messages": 256,
+      "primary_hit": true,
+      "extended_hit": true,
+      "additional_witness_accepted": false,
+      "selected": "c030"
+    },
+    {
+      "method": "qwen-0.8b",
+      "id": "club_workshop-q14-n128",
+      "messages": 128,
+      "primary_hit": false,
+      "extended_hit": false,
+      "additional_witness_accepted": false,
+      "selected": "c031"
+    },
+    {
+      "method": "qwen-0.8b",
+      "id": "club_workshop-q14-n256",
+      "messages": 256,
+      "primary_hit": false,
+      "extended_hit": false,
+      "additional_witness_accepted": false,
+      "selected": "c031"
+    },
+    {
+      "method": "qwen-0.8b",
+      "id": "club_workshop-q15-n128",
+      "messages": 128,
+      "primary_hit": false,
+      "extended_hit": false,
+      "additional_witness_accepted": false,
+      "selected": "c031"
+    },
+    {
+      "method": "qwen-0.8b",
+      "id": "club_workshop-q15-n256",
+      "messages": 256,
+      "primary_hit": false,
+      "extended_hit": false,
+      "additional_witness_accepted": false,
+      "selected": "c031"
+    },
+    {
+      "method": "qwen-0.8b",
+      "id": "club_workshop-q16-n128",
+      "messages": 128,
+      "primary_hit": true,
+      "extended_hit": true,
+      "additional_witness_accepted": false,
+      "selected": "c031"
+    },
+    {
+      "method": "qwen-0.8b",
+      "id": "club_workshop-q16-n256",
+      "messages": 256,
+      "primary_hit": true,
+      "extended_hit": true,
+      "additional_witness_accepted": false,
+      "selected": "c031"
+    },
+    {
+      "method": "qwen-2b",
+      "id": "club_workshop-q01-n128",
+      "messages": 128,
+      "primary_hit": false,
+      "extended_hit": false,
+      "additional_witness_accepted": false,
+      "selected": null
+    },
+    {
+      "method": "qwen-2b",
+      "id": "club_workshop-q01-n256",
+      "messages": 256,
+      "primary_hit": false,
+      "extended_hit": true,
+      "additional_witness_accepted": true,
+      "selected": "c019"
+    },
+    {
+      "method": "qwen-2b",
+      "id": "club_workshop-q02-n128",
+      "messages": 128,
+      "primary_hit": true,
+      "extended_hit": true,
+      "additional_witness_accepted": false,
+      "selected": "c019"
+    },
+    {
+      "method": "qwen-2b",
+      "id": "club_workshop-q02-n256",
+      "messages": 256,
+      "primary_hit": true,
+      "extended_hit": true,
+      "additional_witness_accepted": false,
+      "selected": "c019"
+    },
+    {
+      "method": "qwen-2b",
+      "id": "club_workshop-q03-n128",
+      "messages": 128,
+      "primary_hit": true,
+      "extended_hit": true,
+      "additional_witness_accepted": false,
+      "selected": "c011"
+    },
+    {
+      "method": "qwen-2b",
+      "id": "club_workshop-q03-n256",
+      "messages": 256,
+      "primary_hit": false,
+      "extended_hit": true,
+      "additional_witness_accepted": true,
+      "selected": "c025"
+    },
+    {
+      "method": "qwen-2b",
+      "id": "club_workshop-q04-n128",
+      "messages": 128,
+      "primary_hit": false,
+      "extended_hit": false,
+      "additional_witness_accepted": false,
+      "selected": null
+    },
+    {
+      "method": "qwen-2b",
+      "id": "club_workshop-q04-n256",
+      "messages": 256,
+      "primary_hit": true,
+      "extended_hit": true,
+      "additional_witness_accepted": false,
+      "selected": "c025"
+    },
+    {
+      "method": "qwen-2b",
+      "id": "club_workshop-q05-n128",
+      "messages": 128,
+      "primary_hit": true,
+      "extended_hit": true,
+      "additional_witness_accepted": false,
+      "selected": "c010"
+    },
+    {
+      "method": "qwen-2b",
+      "id": "club_workshop-q05-n256",
+      "messages": 256,
+      "primary_hit": false,
+      "extended_hit": false,
+      "additional_witness_accepted": false,
+      "selected": "c029"
+    },
+    {
+      "method": "qwen-2b",
+      "id": "club_workshop-q06-n128",
+      "messages": 128,
+      "primary_hit": true,
+      "extended_hit": true,
+      "additional_witness_accepted": false,
+      "selected": "c029"
+    },
+    {
+      "method": "qwen-2b",
+      "id": "club_workshop-q06-n256",
+      "messages": 256,
+      "primary_hit": true,
+      "extended_hit": true,
+      "additional_witness_accepted": false,
+      "selected": "c029"
+    },
+    {
+      "method": "qwen-2b",
+      "id": "club_workshop-q07-n128",
+      "messages": 128,
+      "primary_hit": true,
+      "extended_hit": true,
+      "additional_witness_accepted": false,
+      "selected": "c017"
+    },
+    {
+      "method": "qwen-2b",
+      "id": "club_workshop-q07-n256",
+      "messages": 256,
+      "primary_hit": true,
+      "extended_hit": true,
+      "additional_witness_accepted": false,
+      "selected": "c016"
+    },
+    {
+      "method": "qwen-2b",
+      "id": "club_workshop-q08-n128",
+      "messages": 128,
+      "primary_hit": true,
+      "extended_hit": true,
+      "additional_witness_accepted": false,
+      "selected": "c030"
+    },
+    {
+      "method": "qwen-2b",
+      "id": "club_workshop-q08-n256",
+      "messages": 256,
+      "primary_hit": true,
+      "extended_hit": true,
+      "additional_witness_accepted": false,
+      "selected": "c030"
+    },
+    {
+      "method": "qwen-2b",
+      "id": "club_workshop-q09-n128",
+      "messages": 128,
+      "primary_hit": true,
+      "extended_hit": true,
+      "additional_witness_accepted": false,
+      "selected": "c013"
+    },
+    {
+      "method": "qwen-2b",
+      "id": "club_workshop-q09-n256",
+      "messages": 256,
+      "primary_hit": false,
+      "extended_hit": false,
+      "additional_witness_accepted": false,
+      "selected": "c025"
+    },
+    {
+      "method": "qwen-2b",
+      "id": "club_workshop-q10-n128",
+      "messages": 128,
+      "primary_hit": false,
+      "extended_hit": false,
+      "additional_witness_accepted": false,
+      "selected": "c025"
+    },
+    {
+      "method": "qwen-2b",
+      "id": "club_workshop-q10-n256",
+      "messages": 256,
+      "primary_hit": true,
+      "extended_hit": true,
+      "additional_witness_accepted": false,
+      "selected": "c022"
+    },
+    {
+      "method": "qwen-2b",
+      "id": "club_workshop-q11-n128",
+      "messages": 128,
+      "primary_hit": true,
+      "extended_hit": true,
+      "additional_witness_accepted": false,
+      "selected": "c023"
+    },
+    {
+      "method": "qwen-2b",
+      "id": "club_workshop-q11-n256",
+      "messages": 256,
+      "primary_hit": true,
+      "extended_hit": true,
+      "additional_witness_accepted": false,
+      "selected": "c022"
+    },
+    {
+      "method": "qwen-2b",
+      "id": "club_workshop-q12-n128",
+      "messages": 128,
+      "primary_hit": true,
+      "extended_hit": true,
+      "additional_witness_accepted": false,
+      "selected": "c023"
+    },
+    {
+      "method": "qwen-2b",
+      "id": "club_workshop-q12-n256",
+      "messages": 256,
+      "primary_hit": false,
+      "extended_hit": false,
+      "additional_witness_accepted": false,
+      "selected": "c006"
+    },
+    {
+      "method": "qwen-2b",
+      "id": "club_workshop-q13-n128",
+      "messages": 128,
+      "primary_hit": true,
+      "extended_hit": true,
+      "additional_witness_accepted": false,
+      "selected": "c030"
+    },
+    {
+      "method": "qwen-2b",
+      "id": "club_workshop-q13-n256",
+      "messages": 256,
+      "primary_hit": true,
+      "extended_hit": true,
+      "additional_witness_accepted": false,
+      "selected": "c030"
+    },
+    {
+      "method": "qwen-2b",
+      "id": "club_workshop-q14-n128",
+      "messages": 128,
+      "primary_hit": false,
+      "extended_hit": false,
+      "additional_witness_accepted": false,
+      "selected": "c026"
+    },
+    {
+      "method": "qwen-2b",
+      "id": "club_workshop-q14-n256",
+      "messages": 256,
+      "primary_hit": false,
+      "extended_hit": false,
+      "additional_witness_accepted": false,
+      "selected": "c026"
+    },
+    {
+      "method": "qwen-2b",
+      "id": "club_workshop-q15-n128",
+      "messages": 128,
+      "primary_hit": false,
+      "extended_hit": false,
+      "additional_witness_accepted": false,
+      "selected": "c030"
+    },
+    {
+      "method": "qwen-2b",
+      "id": "club_workshop-q15-n256",
+      "messages": 256,
+      "primary_hit": false,
+      "extended_hit": false,
+      "additional_witness_accepted": false,
+      "selected": "c030"
+    },
+    {
+      "method": "qwen-2b",
+      "id": "club_workshop-q16-n128",
+      "messages": 128,
+      "primary_hit": false,
+      "extended_hit": false,
+      "additional_witness_accepted": false,
+      "selected": null
+    },
+    {
+      "method": "qwen-2b",
+      "id": "club_workshop-q16-n256",
+      "messages": 256,
+      "primary_hit": false,
+      "extended_hit": false,
+      "additional_witness_accepted": false,
+      "selected": null
+    }
+  ]
+}

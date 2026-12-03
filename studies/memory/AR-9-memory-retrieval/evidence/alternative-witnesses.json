@@ -1,0 +1,24 @@
+{
+  "status": "supplementary_author_review_after_v4_started",
+  "changes_frozen_primary_labels": false,
+  "independent_semantic_review": false,
+  "scope": "Two explicit retrospective confirmations; this is not an exhaustive semantic adjudication of every chunk.",
+  "items": [
+    {
+      "base_id": "club_workshop-q01",
+      "alternative_evidence_message_ids": [
+        145
+      ],
+      "text": "После замера стола решил взять для лампы провод длиной три метра вместо двух.",
+      "reason": "Позднее сообщение явно называет прежнее значение через замену; оно также подтверждает ответ об исходном плане."
+    },
+    {
+      "base_id": "club_workshop-q03",
+      "alternative_evidence_message_ids": [
+        197
+      ],
+      "text": "Для следующего яблочного пирога записали семьдесят граммов сахара вместо ста.",
+      "reason": "Позднее сообщение явно называет прежнее значение через замену; оно также подтверждает ответ об исходном плане."
+    }
+  ]
+}
