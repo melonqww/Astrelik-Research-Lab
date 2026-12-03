@@ -17,6 +17,7 @@ A non-commercial research lab studying language-model training, data, memory, ev
 | [AR-7 — Repeating a layer in a pretrained language model](studies/inference/AR-7-layer-recurrence/README.md) | Inference and model architecture | Exploratory paired study across two models; three seeds per task |
 | [AR-7 continuation — Recurrence under a time ceiling](studies/inference/AR-7-compute-budget/README.md) | Inference and evaluation | Two models, 16 tasks and two seeds; time-ceiling comparison |
 | [AR-8 — Fact versions and memory](studies/memory/AR-8-record-versioning/README.md) | Memory and evaluation | Structured replay and small model-based comparison |
+| [AR-9 — Retrieving facts without a known key](studies/memory/AR-9-memory-retrieval/README.md) | Memory and retrieval | Small controlled comparison; four retrieval methods |
 
 Study reports are currently written in Russian. Each report presents its question, method, results, limitations, and available reproduction materials. Negative results are retained; releasing an improved model is not a requirement for a useful study.
 

@@ -1,0 +1,4 @@
+data/scenarios-v1.json -text whitespace=cr-at-eol
+data/protocol.md -text
+source/*.py -text
+metrics/reader.csv -text whitespace=cr-at-eol

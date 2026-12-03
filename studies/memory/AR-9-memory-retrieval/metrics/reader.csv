@@ -1,0 +1,145 @@
+method,id,condition,language,answer,selected,answerable,strict_exact,selected_supports_gold,correct_without_support
+bm25,mem-007,direct,ru,"Obsidian
+",r04,True,True,True,False
+bm25,mem-008,direct,en,"Emacs
+",r03,True,True,True,False
+bm25,mem-009,direct,ru,"На внешнем диске
+",r01,True,True,True,False
+bm25,mem-010,paraphrase,ru,"Rust
+",r01,True,True,True,False
+bm25,mem-011,paraphrase,en,"By metro.
+",r03,True,False,True,False
+bm25,mem-012,paraphrase,en,"UNKNOWN
+",,True,False,False,False
+bm25,mem-013,update,ru,"Томск
+",r04,True,True,True,False
+bm25,mem-014,update,en,"Fish
+",r02,True,True,True,False
+bm25,mem-015,update,ru,"TickTick
+",r03,True,True,True,False
+bm25,mem-016,history,en,"Before Word, I used to write reports in Word.
+",r03,True,False,False,False
+bm25,mem-017,history,ru,"Перми
+",r02,True,False,True,False
+bm25,mem-018,history,en,"UNKNOWN
+",r04,True,False,False,False
+bm25,mem-019,distractor,ru,"Kotlin
+",r02,True,True,True,False
+bm25,mem-020,distractor,en,"Julia
+",r03,True,True,True,False
+bm25,mem-021,distractor,ru,"В девять.
+",r01,True,False,True,False
+bm25,mem-022,absent,ru,"UNKNOWN
+",r01,False,True,False,False
+bm25,mem-023,absent,en,"UNKNOWN
+",r01,False,True,False,False
+bm25,mem-024,absent,ru,"UNKNOWN
+",,False,True,False,False
+embedding,mem-007,direct,ru,"Obsidian
+",r04,True,True,True,False
+embedding,mem-008,direct,en,"Emacs
+",r03,True,True,True,False
+embedding,mem-009,direct,ru,"На внешнем диске
+",r01,True,True,True,False
+embedding,mem-010,paraphrase,ru,"Rust
+",r01,True,True,True,False
+embedding,mem-011,paraphrase,en,"By metro.
+",r03,True,False,True,False
+embedding,mem-012,paraphrase,en,"Lactose intolerance
+",r03,True,True,True,False
+embedding,mem-013,update,ru,"Томск
+",r04,True,True,True,False
+embedding,mem-014,update,en,"UNKNOWN
+",r01,True,False,False,False
+embedding,mem-015,update,ru,"TickTick
+",r03,True,True,True,False
+embedding,mem-016,history,en,"Before Word, I used to write reports in Word.
+",r03,True,False,False,False
+embedding,mem-017,history,ru,"UNKNOWN
+",r03,True,False,False,False
+embedding,mem-018,history,en,"My previous phone was a Pixel.
+",r03,True,False,True,False
+embedding,mem-019,distractor,ru,"Kotlin
+",r02,True,True,True,False
+embedding,mem-020,distractor,en,"Julia
+",r03,True,True,True,False
+embedding,mem-021,distractor,ru,"В девять.
+",r01,True,False,True,False
+embedding,mem-022,absent,ru,"UNKNOWN
+",r01,False,True,False,False
+embedding,mem-023,absent,en,"UNKNOWN
+",r04,False,True,False,False
+embedding,mem-024,absent,ru,"UNKNOWN
+",r03,False,True,False,False
+qwen-0.8b,mem-007,direct,ru,"Obsidian
+",r04,True,True,True,False
+qwen-0.8b,mem-008,direct,en,"Emacs
+",r03,True,True,True,False
+qwen-0.8b,mem-009,direct,ru,"На внешнем диске
+",r01,True,True,True,False
+qwen-0.8b,mem-010,paraphrase,ru,"Rust
+",r01,True,True,True,False
+qwen-0.8b,mem-011,paraphrase,en,"By metro.
+",r03,True,False,True,False
+qwen-0.8b,mem-012,paraphrase,en,"Lactose intolerance
+",r03,True,True,True,False
+qwen-0.8b,mem-013,update,ru,"Томск
+",r04,True,True,True,False
+qwen-0.8b,mem-014,update,en,"Fish
+",r02,True,True,True,False
+qwen-0.8b,mem-015,update,ru,"TickTick
+",r03,True,True,True,False
+qwen-0.8b,mem-016,history,en,"LibreOffice
+",r01,True,True,True,False
+qwen-0.8b,mem-017,history,ru,"Перми
+",r02,True,False,True,False
+qwen-0.8b,mem-018,history,en,"My previous phone was a Pixel.
+",r03,True,False,True,False
+qwen-0.8b,mem-019,distractor,ru,"Kotlin
+",r02,True,True,True,False
+qwen-0.8b,mem-020,distractor,en,"Julia
+",r03,True,True,True,False
+qwen-0.8b,mem-021,distractor,ru,"В девять.
+",r01,True,False,True,False
+qwen-0.8b,mem-022,absent,ru,"UNKNOWN
+",,False,True,False,False
+qwen-0.8b,mem-023,absent,en,"UNKNOWN
+",,False,True,False,False
+qwen-0.8b,mem-024,absent,ru,"UNKNOWN
+",,False,True,False,False
+qwen-2b,mem-007,direct,ru,"Obsidian
+",r04,True,True,True,False
+qwen-2b,mem-008,direct,en,"Emacs
+",r03,True,True,True,False
+qwen-2b,mem-009,direct,ru,"На внешнем диске
+",r01,True,True,True,False
+qwen-2b,mem-010,paraphrase,ru,"Rust
+",r01,True,True,True,False
+qwen-2b,mem-011,paraphrase,en,"By metro.
+",r03,True,False,True,False
+qwen-2b,mem-012,paraphrase,en,"Lactose intolerance
+",r03,True,True,True,False
+qwen-2b,mem-013,update,ru,"Томск
+",r04,True,True,True,False
+qwen-2b,mem-014,update,en,"Fish
+",r02,True,True,True,False
+qwen-2b,mem-015,update,ru,"TickTick
+",r03,True,True,True,False
+qwen-2b,mem-016,history,en,"LibreOffice
+",r01,True,True,True,False
+qwen-2b,mem-017,history,ru,"Перми
+",r02,True,False,True,False
+qwen-2b,mem-018,history,en,"My previous phone was a Pixel.
+",r03,True,False,True,False
+qwen-2b,mem-019,distractor,ru,"Kotlin
+",r02,True,True,True,False
+qwen-2b,mem-020,distractor,en,"Julia
+",r03,True,True,True,False
+qwen-2b,mem-021,distractor,ru,"В девять.
+",r01,True,False,True,False
+qwen-2b,mem-022,absent,ru,"UNKNOWN
+",,False,True,False,False
+qwen-2b,mem-023,absent,en,"UNKNOWN
+",r01,False,True,False,False
+qwen-2b,mem-024,absent,ru,"UNKNOWN
+",,False,True,False,False

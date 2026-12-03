@@ -1,0 +1,109 @@
+{
+  "status": "posthoc_ai_review",
+  "independent_human_review": false,
+  "methods": {
+    "bm25": {
+      "strict_exact": 12,
+      "posthoc_accepted_variants": 3,
+      "posthoc_total": 15,
+      "cases": 18,
+      "details": [
+        {
+          "id": "mem-011",
+          "answer": "By metro.\n",
+          "reason": "By metro = metro"
+        },
+        {
+          "id": "mem-017",
+          "answer": "Перми\n",
+          "reason": "Перми — падеж от Пермь"
+        },
+        {
+          "id": "mem-021",
+          "answer": "В девять.\n",
+          "reason": "В девять = девять"
+        }
+      ]
+    },
+    "embedding": {
+      "strict_exact": 12,
+      "posthoc_accepted_variants": 3,
+      "posthoc_total": 15,
+      "cases": 18,
+      "details": [
+        {
+          "id": "mem-011",
+          "answer": "By metro.\n",
+          "reason": "By metro = metro"
+        },
+        {
+          "id": "mem-018",
+          "answer": "My previous phone was a Pixel.\n",
+          "reason": "Полное предложение однозначно называет Pixel"
+        },
+        {
+          "id": "mem-021",
+          "answer": "В девять.\n",
+          "reason": "В девять = девять"
+        }
+      ]
+    },
+    "qwen-0.8b": {
+      "strict_exact": 14,
+      "posthoc_accepted_variants": 4,
+      "posthoc_total": 18,
+      "cases": 18,
+      "details": [
+        {
+          "id": "mem-011",
+          "answer": "By metro.\n",
+          "reason": "By metro = metro"
+        },
+        {
+          "id": "mem-017",
+          "answer": "Перми\n",
+          "reason": "Перми — падеж от Пермь"
+        },
+        {
+          "id": "mem-018",
+          "answer": "My previous phone was a Pixel.\n",
+          "reason": "Полное предложение однозначно называет Pixel"
+        },
+        {
+          "id": "mem-021",
+          "answer": "В девять.\n",
+          "reason": "В девять = девять"
+        }
+      ]
+    },
+    "qwen-2b": {
+      "strict_exact": 14,
+      "posthoc_accepted_variants": 4,
+      "posthoc_total": 18,
+      "cases": 18,
+      "details": [
+        {
+          "id": "mem-011",
+          "answer": "By metro.\n",
+          "reason": "By metro = metro"
+        },
+        {
+          "id": "mem-017",
+          "answer": "Перми\n",
+          "reason": "Перми — падеж от Пермь"
+        },
+        {
+          "id": "mem-018",
+          "answer": "My previous phone was a Pixel.\n",
+          "reason": "Полное предложение однозначно называет Pixel"
+        },
+        {
+          "id": "mem-021",
+          "answer": "В девять.\n",
+          "reason": "В девять = девять"
+        }
+      ]
+    }
+  },
+  "note": "Only four predefined-after-observation unambiguous variants are accepted; strict metric and raw outputs remain primary. The same research agent reviewed these outputs; no general semantic grader."
+}
